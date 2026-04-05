@@ -1,0 +1,939 @@
+{
+  "lectures": [
+    {
+      "id": 1,
+      "title": "The Equivalence Principle and Curved Spacetime",
+      "subtitle": "How gravity equals acceleration and why spacetime must be curved",
+      "topics": [
+        {
+          "name": "The Equivalence Principle",
+          "explanation": "Einstein's deep insight that a uniform gravitational field is physically indistinguishable from being in an accelerating reference frame. This is not merely an analogy but a foundational principle of nature.",
+          "details": "Consider a rocket accelerating upward with acceleration \\(g\\). An occupant feels pressed to the floor in exactly the same way as standing on Earth's surface. More precisely, the equation of motion in an accelerated frame produces a fictitious force \\(F_{\\text{grav}} = -mg\\) that is proportional to mass — the hallmark of gravity. This explains the universality of free fall: since \\(F = ma\\) and \\(F_{\\text{grav}} = mg\\), the mass cancels and all objects accelerate identically. Einstein elevated this from an empirical accident to a fundamental principle."
+        },
+        {
+          "name": "Inertial vs. Accelerated Reference Frames",
+          "explanation": "Inertial frames are related by uniform velocity (Galilean boosts in the non-relativistic limit), while accelerated frames introduce fictitious forces. The coordinate transformation between them is curvilinear rather than linear.",
+          "details": "For two frames with relative uniform velocity \\(V\\), the transformation is \\(z' = z - Vt\\), \\(t' = t\\). Newton's second law is form-invariant: \\(F = m\\ddot{z}' = m\\ddot{z}\\). For an accelerating frame with \\(z' = z - \\tfrac{1}{2}GT^2\\), differentiating twice gives \\(\\ddot{z}' = \\ddot{z} - G\\), so Newton's law becomes \\(F - mG = m\\ddot{z}'\\). The extra term \\(-mG\\) is the fictitious gravitational force. The key observation is that this transformation involves curved (parabolic) worldlines rather than straight lines in spacetime."
+        },
+        {
+          "name": "Bending of Light by Gravity",
+          "explanation": "Using the equivalence principle, Einstein predicted that gravity must bend light — a consequence completely absent from pre-relativistic thinking where light and gravity were considered unrelated.",
+          "details": "In a freely falling (inertial) frame, a horizontal light ray travels in a straight line: \\(x = ct\\), \\(z = 0\\). Transforming to an upward-accelerating frame via \\(z' = z - \\tfrac{1}{2}GT^2\\) gives \\(z' = -\\tfrac{G}{2c^2}x^2\\). The light ray follows a downward parabolic arc. By the equivalence principle, this is indistinguishable from a real gravitational field bending the light. Einstein thus predicted that starlight passing near the Sun is deflected — later confirmed by Eddington's 1919 eclipse expedition."
+        },
+        {
+          "name": "Tidal Forces and the Limits of the Equivalence Principle",
+          "explanation": "The equivalence principle holds only locally, in a sufficiently small region. Over extended regions, real gravitational fields show tidal effects — differential forces that cannot be removed by any coordinate transformation.",
+          "details": "A real gravitational field (e.g., the Sun's) points radially inward, so nearby particles are pulled toward a common center. An extended freely-falling object is stretched radially (head-to-feet) and compressed transversely (shoulder-to-shoulder). These tidal forces are frame-independent — you cannot accelerate away from them. Mathematically, tidal forces are related to the second derivatives of the gravitational potential, \\(\\partial^2 \\Phi / \\partial x^i \\partial x^j\\), and in GR they correspond to the Riemann curvature tensor. The equivalence principle is exact only in the limit of an infinitesimally small laboratory over an infinitesimally short time."
+        },
+        {
+          "name": "Curvilinear Coordinate Transformations and Geometry",
+          "explanation": "Accelerated frames correspond to curvilinear coordinate transformations of flat spacetime. This connects the physics of acceleration to the mathematics of curved coordinates, hinting that gravity is geometry.",
+          "details": "In Minkowski space, inertial frames are related by linear (Lorentz) transformations that map straight worldlines to straight worldlines. Accelerated transformations are nonlinear and map straight worldlines to curved ones. Apparent 'gravitational' forces arise from the curvature of the coordinate system. This is the mathematical seed of GR: to represent genuine gravity (which cannot be globally removed), one needs a spacetime that is intrinsically curved — one where no global coordinate transformation can flatten the metric everywhere."
+        },
+        {
+          "name": "Spacetime Diagrams and Trajectories",
+          "explanation": "Spacetime diagrams plot position against time, making coordinate transformations and the structure of motions visually clear. Inertial motion gives straight worldlines; accelerated motion gives hyperbolas.",
+          "details": "In a \\((t, z)\\) diagram, lines of constant \\(z' = z - VT\\) are straight lines with slope \\(1/V\\) — confirming the linear nature of inertial boosts. For an accelerating frame with \\(z' = z - \\tfrac{1}{2}GT^2\\), lines of constant \\(z'\\) are parabolas. This curving of coordinate lines is exactly what introduces an apparent force in Newton's law. In relativistic GR, the analogous structure uses hyperbolic worldlines (uniformly accelerated observers) in Minkowski space, which will later be recognized as the near-horizon structure of black holes."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Coordinate transformation to accelerated frame",
+          "latex": "z' = z - \\frac{1}{2}GT^2, \\quad t' = t",
+          "description": "Relates coordinates of an inertial frame \\((z,t)\\) to those of a uniformly accelerating frame \\((z',t')\\) with upward acceleration \\(G\\)"
+        },
+        {
+          "name": "Newton's law in accelerated frame",
+          "latex": "F - mG = m\\ddot{z}'",
+          "description": "The equation of motion in the accelerated frame: the extra term \\(-mG\\) acts exactly like a uniform gravitational force"
+        },
+        {
+          "name": "Light ray trajectory in accelerated frame",
+          "latex": "z' = -\\frac{G}{2c^2}x^2",
+          "description": "A horizontal light ray in an accelerating frame follows a downward parabola, demonstrating gravitational bending of light"
+        },
+        {
+          "name": "Universality of free fall",
+          "latex": "\\ddot{\\mathbf{x}} = -\\nabla\\Phi",
+          "description": "Because gravitational force is proportional to mass, the mass cancels in \\(F=ma\\), giving a mass-independent acceleration"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "1-1",
+          "question": "An elevator of height \\(H = 3\\,\\text{m}\\) accelerates upward with \\(g = 9.8\\,\\text{m/s}^2\\). A flashlight on one wall fires a horizontal beam at \\(t=0\\) when the elevator is momentarily at rest in an inertial frame. (a) In the inertial frame, write the trajectory of the light ray. (b) Transform to the elevator frame to find the trajectory. (c) By how much does the beam appear to 'fall' by the time it crosses the elevator?",
+          "difficulty": "intermediate",
+          "solution": "**Step 1: Trajectory in the inertial frame.**\nThe light travels horizontally: \\(x = ct\\), \\(z_{\\text{inertial}} = 0\\).\n\n**Step 2: Coordinate transformation.**\nThe elevator floor is at height \\(z_{\\text{floor}} = \\tfrac{1}{2}g t^2\\) in the inertial frame. The elevator-frame height is:\n\\[z' = z_{\\text{inertial}} - z_{\\text{floor}} = 0 - \\tfrac{1}{2}g t^2 = -\\tfrac{1}{2}g t^2\\]\nSubstituting \\(t = x/c\\):\n\\[z' = -\\frac{g}{2c^2}x^2\\]\n\n**Step 3: Calculate the deflection.**\nWhen \\(x = H = 3\\,\\text{m}\\) (crossing the elevator width, noting the horizontal direction is \\(x\\)):\n\\[\\Delta z' = -\\frac{9.8}{2 \\times (3\\times10^8)^2}\\times(3)^2 = -\\frac{9.8 \\times 9}{2 \\times 9\\times10^{16}} \\approx -4.9\\times10^{-16}\\,\\text{m}\\]\n\n**Conclusion:** The deflection is negligibly small (\\(\\sim 10^{-16}\\,\\text{m}\\)) because the light crosses the elevator in the tiny time \\(t = H/c \\sim 10^{-8}\\,\\text{s}\\). However, the *principle* is clear: the beam bends downward in the elevator frame, exactly as if it were in a gravitational field.",
+          "hint": "The elevator floor moves up as \\(z_{\\text{floor}} = \\tfrac{1}{2}gt^2\\). The beam's height in the elevator frame is its inertial height minus the floor's height."
+        },
+        {
+          "id": "1-2",
+          "question": "Two particles are released from rest at the same height but separated by a horizontal distance \\(d = 1\\,\\text{m}\\) in the gravitational field of a point mass \\(M\\) at distance \\(R = 6400\\,\\text{km}\\) (Earth's surface). (a) Find the gravitational acceleration for each particle. (b) Find the relative horizontal acceleration between the two particles (tidal acceleration). (c) Explain why this relative acceleration cannot be removed by going to a freely-falling frame.",
+          "difficulty": "intermediate",
+          "solution": "**Step 1: Gravitational accelerations.**\nParticle 1 at position \\((0, R)\\) has acceleration \\(\\mathbf{g}_1 = -\\frac{GM}{R^2}\\hat{z}\\) (pointing down).\nParticle 2 at position \\((d, R)\\) has acceleration pointing toward the center at angle \\(\\theta = \\arctan(d/R)\\) from vertical.\nFor \\(d \\ll R\\), the horizontal component of \\(\\mathbf{g}_2\\) is:\n\\[g_{2,x} \\approx -\\frac{GM}{R^3}d\\]\n\n**Step 2: Relative (tidal) acceleration.**\nThe relative horizontal acceleration is:\n\\[\\delta g_x = g_{2,x} - g_{1,x} = -\\frac{GM}{R^3}d\\]\nFor Earth: \\(GM/R^3 = g/R \\approx 9.8/(6.4\\times10^6) \\approx 1.5\\times10^{-6}\\,\\text{s}^{-2}\\), so \\(\\delta g_x \\approx -1.5\\times10^{-6}\\,\\text{m/s}^2\\).\n\n**Step 3: Why it cannot be removed.**\nA freely-falling frame cancels the *uniform* part of gravity, i.e., the center-of-mass acceleration. But the tidal part depends on relative position — it makes the two particles accelerate toward each other horizontally. This relative acceleration is a physical, invariant quantity: both observers (inertial and freely-falling) agree that the particles converge. It corresponds to the curvature of spacetime, which no coordinate transformation can eliminate.",
+          "hint": "Tidal forces arise from the gradient of gravity: \\(\\delta g_i = -\\partial^2\\Phi/\\partial x^i\\partial x^j \\, \\delta x^j\\). The freely-falling frame removes only the local value of \\(g\\), not its spatial variation."
+        },
+        {
+          "id": "1-3",
+          "question": "Consider a particle of mass \\(m\\) on a frictionless inclined plane inside an elevator accelerating upward at rate \\(a\\). (a) Write the equation of motion in the inertial (lab) frame. (b) Transform to the elevator frame. (c) What effective gravitational acceleration does the particle 'feel' in the elevator frame? Is this consistent with the equivalence principle?",
+          "difficulty": "beginner",
+          "solution": "**Step 1: Inertial frame.**\nLet \\(\\theta\\) be the angle of the incline. In the lab frame, the particle experiences gravity \\(-mg\\) downward and a normal force \\(N\\) perpendicular to the incline. The component along the incline (taking down the slope as positive) is:\n\\[m\\ddot{s}_{\\text{lab}} = mg\\sin\\theta - N\\cos\\theta\\]\nBut the elevator floor accelerates at \\(a\\) upward, so the constraint from the incline adds complexity. More directly:\n\n**Step 2: Elevator frame transformation.**\nIn the elevator frame, there is a pseudo-force \\(-ma\\) directed downward (opposite to the acceleration). The total effective downward acceleration is \\(g_{\\text{eff}} = g + a\\).\n\n**Step 3: Equation of motion in elevator frame.**\nThe particle slides along the incline under effective gravity \\(g_{\\text{eff}} = g + a\\). The acceleration along the incline is:\n\\[\\ddot{s}' = (g + a)\\sin\\theta\\]\nThis is exactly what you would get if the particle were on the same inclined plane in a gravitational field of strength \\(g + a\\).\n\n**Consistency with equivalence principle:** Yes — the elevator occupant cannot distinguish between the acceleration \\(a\\) and an additional gravitational field of the same magnitude. The effective gravity is simply increased from \\(g\\) to \\(g+a\\).",
+          "hint": "In the accelerating frame, add a pseudo-force \\(-ma\\) (downward) to all objects. The result looks like increased gravity."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "1-E1",
+          "question": "A photon is emitted horizontally with frequency \\(f_0\\) at the floor of a tower of height \\(h\\) in a uniform gravitational field \\(g\\). Using the equivalence principle (replace the tower with a rocket accelerating at \\(g\\)), derive the gravitational redshift: the frequency measured at the top of the tower. Express the result in terms of \\(f_0\\), \\(g\\), \\(h\\), and \\(c\\). Then argue why this implies that time runs slower at lower gravitational potential.",
+          "solution": "**Setup via equivalence principle:**\nReplace the tower with a rocket of height \\(h\\) accelerating upward at \\(g\\), momentarily at rest when the photon is emitted from the floor.\n\n**Doppler shift analysis:**\nThe photon takes time \\(\\Delta t = h/c\\) to travel from floor to ceiling. During this time, the top of the rocket acquires an upward velocity:\n\\[v = g \\cdot \\Delta t = \\frac{gh}{c}\\]\nThe ceiling is moving away from the photon, so there is a Doppler redshift. For \\(v \\ll c\\):\n\\[f_{\\text{top}} = f_0\\left(1 - \\frac{v}{c}\\right) = f_0\\left(1 - \\frac{gh}{c^2}\\right)\\]\n\n**Gravitational redshift formula:**\n\\[\\boxed{f_{\\text{top}} = f_0\\left(1 - \\frac{gh}{c^2}\\right)}\\]\n\n**Time dilation implication:**\nFrequency is inversely proportional to the period of oscillation (the 'tick rate' of an atomic clock emitting that light). If a clock at the bottom emits \\(f_0\\) ticks per second, then an observer at height \\(h\\) measures only \\(f_0(1 - gh/c^2)\\) ticks per second arriving. This means the lower clock is running *slower* by the factor \\((1 - gh/c^2)\\). In terms of potential \\(\\Phi = gh\\): clocks at lower potential run slower. This is a direct consequence of the equivalence principle and is gravitational time dilation."
+        },
+        {
+          "id": "1-E2",
+          "question": "Two observers, Alice (stationary in an inertial frame) and Bob (in a uniformly accelerating rocket with acceleration \\(g\\)), both set their clocks to zero at the moment Bob's rocket has zero velocity. A light signal is sent from Alice to Bob at coordinate time \\(t_A\\). Show that if Bob is at position \\(z_B(t) = \\tfrac{1}{2}gt^2\\) from the point of emission, the signal arrives at Bob at time \\(t_{\\text{arrive}} = \\frac{c}{g}\\left(\\sqrt{1 + \\frac{2g t_A}{c}} - 1\\right) + \\frac{t_A}{\\ldots}\\). Then argue qualitatively that signals sent after a critical time never reach Bob (horizon), and connect this to the concept of a black hole event horizon.",
+          "solution": "**Signal trajectory:**\nLight emitted at \\(t_A\\) (Alice at \\(z=0\\)) travels as \\(z_{\\text{light}}(t) = c(t - t_A)\\).\n\n**Bob's position:**\n\\(z_B(t) = \\tfrac{1}{2}g t^2\\) (starting from rest at origin).\n\n**Intersection condition:**\n\\[c(t - t_A) = \\tfrac{1}{2}gt^2\\]\n\\[gt^2 - 2ct + 2ct_A = 0\\]\n\\[t = \\frac{c \\pm \\sqrt{c^2 - 2g c t_A}}{g}\\]\nTaking the physical (positive, larger) root:\n\\[t_{\\text{arrive}} = \\frac{c + \\sqrt{c^2 - 2gct_A}}{g}\\]\nThis is real only when \\(c^2 - 2gct_A \\geq 0\\), i.e., \\(t_A \\leq c/(2g)\\).\n\n**Horizon:**\nFor \\(t_A > c/(2g)\\), the discriminant is negative — no real solution exists. Signals sent after \\(t_A^{\\text{crit}} = c/(2g)\\) never reach Bob.\n\n**Connection to black holes:**\nThis is precisely the structure of a Rindler horizon — the acceleration horizon of a uniformly accelerating observer. Near the horizon of a Schwarzschild black hole, an observer hovering at constant \\(r\\) must maintain a huge acceleration. Signals from inside the horizon (\\(r < 2GM/c^2\\)) cannot reach outside observers, just as Alice's late signals cannot reach Bob. The equivalence principle connects acceleration horizons to gravitational horizons."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tensor Analysis and the Metric",
+      "subtitle": "Covariant and contravariant tensors, the metric tensor, and intrinsic geometry",
+      "topics": [
+        {
+          "name": "Intrinsic vs. Extrinsic Geometry",
+          "explanation": "Intrinsic geometry concerns only properties measurable by a creature confined to the surface — distances, angles, and curvature — independent of how the surface is embedded in a higher-dimensional space.",
+          "details": "A flat sheet of paper rolled into a cylinder has the same intrinsic geometry as the flat sheet: all distances along the surface are unchanged, so a bug on the surface cannot detect the rolling. This is extrinsic curvature (related to the embedding) as distinct from intrinsic curvature. In GR, we care about intrinsic curvature because spacetime is not 'embedded' in anything larger — spacetime itself is the arena. Intrinsic curvature is detected by measuring triangle angle sums, parallel transport around loops, or computing the Riemann tensor."
+        },
+        {
+          "name": "The Metric Tensor",
+          "explanation": "The metric tensor \\(g_{mn}\\) encodes all information about distances in a space. It turns coordinate separations \\(dx^m\\) into physical distances via \\(ds^2 = g_{mn}dx^m dx^n\\).",
+          "details": "Given two nearby points separated by coordinate differences \\(dx^m\\), the squared physical distance is \\(ds^2 = g_{mn}(x)\\,dx^m\\,dx^n\\) (Einstein summation implied). The metric is a symmetric matrix function of position. For Euclidean space in Cartesian coordinates, \\(g_{mn} = \\delta_{mn}\\). In polar coordinates on the plane, \\(g_{rr}=1,\\ g_{\\theta\\theta}=r^2,\\ g_{r\\theta}=0\\). For the sphere (latitude \\(\\theta\\), longitude \\(\\phi\\)): \\(ds^2 = R^2(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2)\\). The metric completely defines the geometry — a space is flat if and only if there exist coordinates in which \\(g_{mn} = \\delta_{mn}\\) everywhere."
+        },
+        {
+          "name": "Contravariant and Covariant Vectors",
+          "explanation": "There are two types of vector indices in curved spaces. Contravariant vectors (upper index) transform like coordinate differentials; covariant vectors (lower index) transform like gradients.",
+          "details": "Under a coordinate change \\(x^m \\to y^m(x)\\), a contravariant vector transforms as \\(V'^m = (\\partial y^m/\\partial x^n)V^n\\), while a covariant vector transforms as \\(W'_m = (\\partial x^n/\\partial y^m)W_n\\). The prototype contravariant vector is \\(dx^m\\) (displacement). The prototype covariant vector is \\(\\partial f/\\partial x^m\\) (gradient of a scalar). The two types coincide in Cartesian coordinates but differ in curvilinear ones. The covariant components of a vector \\(V_m = g_{mn}V^n\\) are obtained by 'lowering' the index with the metric, and \\(V^m = g^{mn}V_n\\) raises it using the inverse metric."
+        },
+        {
+          "name": "Tensors and Their Transformation Properties",
+          "explanation": "A tensor is an object defined by how it transforms under coordinate changes: each upper index transforms with a factor \\(\\partial y/\\partial x\\), each lower index with \\(\\partial x/\\partial y\\).",
+          "details": "A rank-\\((p,q)\\) tensor \\(T^{m_1\\ldots m_p}{}_{n_1\\ldots n_q}\\) transforms as:\n\\[T'^{m_1\\ldots m_p}{}_{n_1\\ldots n_q} = \\frac{\\partial y^{m_1}}{\\partial x^{a_1}}\\cdots\\frac{\\partial y^{m_p}}{\\partial x^{a_p}}\\cdot\\frac{\\partial x^{b_1}}{\\partial y^{n_1}}\\cdots\\frac{\\partial x^{b_q}}{\\partial y^{n_q}}\\cdot T^{a_1\\ldots a_p}{}_{b_1\\ldots b_q}\\]\nThe crucial point: if a tensor is zero in one coordinate system, it is zero in all coordinate systems. This makes tensor equations covariant — they hold in every frame. The metric \\(g_{mn}\\) is itself a covariant tensor of rank 2, and \\(ds^2 = g_{mn}dx^m dx^n\\) is a scalar (rank-0 tensor) invariant under coordinate changes."
+        },
+        {
+          "name": "Raising and Lowering Indices",
+          "explanation": "The metric tensor and its inverse provide a canonical correspondence between contravariant and covariant vectors, enabling index manipulation.",
+          "details": "The inverse metric \\(g^{mn}\\) is defined by \\(g^{mp}g_{pn} = \\delta^m_n\\). Given a contravariant vector \\(V^m\\), its covariant version is \\(V_m = g_{mn}V^n\\). This works for any number of indices: \\(T_{mn} = g_{mp}g_{nq}T^{pq}\\). In Cartesian coordinates \\(g_{mn}=\\delta_{mn}\\), so there is no distinction. In polar coordinates \\(V_\\theta = r^2 V^\\theta\\), reflecting that the unit basis vector along \\(\\theta\\) has physical length \\(r\\). The ability to raise/lower indices allows construction of invariants (scalars) by contracting upper and lower indices: \\(V^m W_m = g_{mn}V^m W^n\\)."
+        },
+        {
+          "name": "Gaussian Normal Coordinates",
+          "explanation": "At any point in a curved space, coordinates can always be chosen so that the metric equals the flat metric and all its first derivatives vanish. This captures the idea that spacetime is locally flat.",
+          "details": "Given a point \\(P\\), one can construct 'best' (Gaussian normal) coordinates such that \\(g_{mn}|_P = \\delta_{mn}\\) and \\(\\partial_r g_{mn}|_P = 0\\). This is proved by counting: there are 40 free coefficients in a quadratic coordinate change in 4D, exactly matching the 40 equations \\(\\partial_r g_{mn} = 0\\) (10 metric components times 4 directions). However, the second derivatives \\(\\partial_r\\partial_s g_{mn}|_P\\) cannot in general be set to zero — they encode physical curvature. This is why curvature first appears at second order, and is captured by the Riemann tensor built from second derivatives of the metric."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Metric (line element)",
+          "latex": "ds^2 = g_{mn}(x)\\,dx^m\\,dx^n",
+          "description": "The squared infinitesimal distance between neighboring points in terms of the metric tensor and coordinate differentials"
+        },
+        {
+          "name": "Contravariant transformation law",
+          "latex": "V'^m = \\frac{\\partial y^m}{\\partial x^n} V^n",
+          "description": "How contravariant vector components change under a coordinate change from \\(x\\) to \\(y\\)"
+        },
+        {
+          "name": "Covariant transformation law",
+          "latex": "W'_m = \\frac{\\partial x^n}{\\partial y^m} W_n",
+          "description": "How covariant vector components change — inverse Jacobian, opposite to the contravariant case"
+        },
+        {
+          "name": "Index lowering/raising",
+          "latex": "V_m = g_{mn}V^n, \\quad V^m = g^{mn}V_n",
+          "description": "The metric and its inverse provide a canonical map between contravariant and covariant components"
+        },
+        {
+          "name": "Inverse metric identity",
+          "latex": "g^{mp}g_{pn} = \\delta^m_n",
+          "description": "The inverse metric \\(g^{mn}\\) is the matrix inverse of \\(g_{mn}\\); their product gives the Kronecker delta"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "2-1",
+          "question": "On the surface of a unit sphere, the metric in spherical coordinates \\((\\theta, \\phi)\\) is \\(ds^2 = d\\theta^2 + \\sin^2\\theta\\,d\\phi^2\\). (a) Write out the metric tensor \\(g_{mn}\\) as a matrix. (b) Find the inverse metric \\(g^{mn}\\). (c) A vector has contravariant components \\(V^\\theta = 1\\), \\(V^\\phi = 0\\) at the equator \\(\\theta = \\pi/2\\). Find its covariant components. (d) Compute \\(V^m V_m\\) and interpret the result.",
+          "difficulty": "beginner",
+          "solution": "**Part (a): Metric tensor.**\n\\[g_{mn} = \\begin{pmatrix} 1 & 0 \\\\ 0 & \\sin^2\\theta \\end{pmatrix}\\]\nwhere \\(m,n\\in\\{\\theta,\\phi\\}\\).\n\n**Part (b): Inverse metric.**\n\\[g^{mn} = \\begin{pmatrix} 1 & 0 \\\\ 0 & \\csc^2\\theta \\end{pmatrix} = \\begin{pmatrix} 1 & 0 \\\\ 0 & 1/\\sin^2\\theta \\end{pmatrix}\\]\nVerify: \\(g^{m k}g_{kn} = \\delta^m_n\\). ✓\n\n**Part (c): Covariant components at \\(\\theta=\\pi/2\\).**\n\\[V_\\theta = g_{\\theta\\theta}V^\\theta + g_{\\theta\\phi}V^\\phi = 1\\cdot1 + 0 = 1\\]\n\\[V_\\phi = g_{\\phi\\theta}V^\\theta + g_{\\phi\\phi}V^\\phi = 0 + \\sin^2(\\pi/2)\\cdot0 = 0\\]\nSo \\(V_\\theta = 1\\), \\(V_\\phi = 0\\).\n\n**Part (d): Scalar magnitude squared.**\n\\[V^m V_m = V^\\theta V_\\theta + V^\\phi V_\\phi = 1\\cdot1 + 0\\cdot0 = 1\\]\nThis is the squared magnitude of the vector — an invariant, independent of coordinate system. The vector has unit length, pointing along the \\(\\theta\\) direction (a meridian) on the unit sphere.",
+          "hint": "Use \\(V_m = g_{mn}V^n\\) for each component separately. At the equator \\(\\sin\\theta = 1\\)."
+        },
+        {
+          "id": "2-2",
+          "question": "Consider the 2D Euclidean plane with metric \\(ds^2 = dr^2 + r^2 d\\phi^2\\) in polar coordinates. A scalar function is \\(f(r,\\phi) = r^2\\cos\\phi\\). (a) Compute the covariant components of its gradient \\(\\nabla_m f = \\partial f/\\partial x^m\\). (b) Raise the index to get the contravariant gradient \\((\\nabla f)^m = g^{mn}\\partial_n f\\). (c) Verify this equals the familiar \\(\\nabla f\\) in polar coordinates: \\((\\nabla f)^r = \\partial f/\\partial r\\), \\((\\nabla f)^\\phi = \\frac{1}{r^2}\\partial f/\\partial\\phi\\).",
+          "difficulty": "intermediate",
+          "solution": "**Part (a): Covariant gradient.**\n\\[\\partial_r f = 2r\\cos\\phi, \\quad \\partial_\\phi f = -r^2\\sin\\phi\\]\nSo \\(\\nabla_r f = 2r\\cos\\phi\\), \\(\\nabla_\\phi f = -r^2\\sin\\phi\\).\n\n**Part (b): Contravariant gradient.**\nThe inverse metric is \\(g^{rr}=1\\), \\(g^{\\phi\\phi}=1/r^2\\), \\(g^{r\\phi}=0\\).\n\\[(\\nabla f)^r = g^{rn}\\partial_n f = g^{rr}\\partial_r f = 2r\\cos\\phi\\]\n\\[(\\nabla f)^\\phi = g^{\\phi n}\\partial_n f = g^{\\phi\\phi}\\partial_\\phi f = \\frac{-r^2\\sin\\phi}{r^2} = -\\sin\\phi\\]\n\n**Part (c): Verification.**\nIn standard vector calculus, the gradient in polar coordinates is:\n\\[(\\nabla f)^r = \\frac{\\partial f}{\\partial r} = 2r\\cos\\phi \\quad ✓\\]\n\\[(\\nabla f)^\\phi = \\frac{1}{r^2}\\frac{\\partial f}{\\partial\\phi} = \\frac{-r^2\\sin\\phi}{r^2} = -\\sin\\phi \\quad ✓\\]\nThe metric correctly accounts for the fact that the \\(\\phi\\) coordinate has physical length \\(r\\,d\\phi\\) per unit of \\(d\\phi\\).",
+          "hint": "The covariant gradient is just the ordinary partial derivative. The contravariant version is obtained by raising with the inverse metric — this accounts for the geometry."
+        },
+        {
+          "id": "2-3",
+          "question": "A 2D Riemannian space has metric \\(g_{mn} = \\begin{pmatrix}1+x^2 & xy \\\\ xy & 1+y^2\\end{pmatrix}\\). (a) Is this metric the same as the flat Euclidean metric? (b) Compute the metric determinant. (c) Find the inverse metric. (d) Evaluate \\(g_{mn}\\) at the origin. What does this tell you about the geometry near the origin?",
+          "difficulty": "intermediate",
+          "solution": "**Part (a): Comparison to flat metric.**\nThe flat Euclidean metric in Cartesian coordinates is \\(\\delta_{mn}\\). Here, the off-diagonal elements are \\(g_{xy} = xy \\neq 0\\) in general, and the diagonal elements are \\(1 + x^2 \\neq 1\\). So this is *not* the standard flat metric in these coordinates. However, this does **not** necessarily mean the space is curved — it could be flat space in unusual coordinates. To determine flatness, we need the Riemann curvature tensor.\n\n**Part (b): Determinant.**\n\\[\\det(g) = (1+x^2)(1+y^2) - (xy)^2 = 1 + x^2 + y^2 + x^2y^2 - x^2y^2 = 1 + x^2 + y^2\\]\n\n**Part (c): Inverse metric.**\n\\[g^{mn} = \\frac{1}{\\det g}\\begin{pmatrix}1+y^2 & -xy \\\\ -xy & 1+x^2\\end{pmatrix} = \\frac{1}{1+x^2+y^2}\\begin{pmatrix}1+y^2 & -xy \\\\ -xy & 1+x^2\\end{pmatrix}\\]\n\n**Part (d): At the origin.**\n\\[g_{mn}|_{(0,0)} = \\begin{pmatrix}1 & 0 \\\\ 0 & 1\\end{pmatrix} = \\delta_{mn}\\]\nAt the origin, the metric looks exactly like flat Euclidean space. This is consistent with the general principle that coordinates can always be chosen so that the metric is locally flat at any given point (Gaussian normal coordinates). The deviation from flat geometry appears in the derivatives of \\(g_{mn}\\) away from the origin.",
+          "hint": "For a 2×2 matrix \\(\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\), the inverse is \\(\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}\\)."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "2-E1",
+          "question": "The surface of a 2-sphere of radius \\(R\\) has metric \\(ds^2 = R^2(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2)\\). (a) A vector \\(\\mathbf{V}\\) has contravariant components \\(V^\\theta = A/R\\), \\(V^\\phi = B/(R\\sin\\theta)\\) at colatitude \\(\\theta\\). Show that its squared magnitude is \\(A^2 + B^2\\), independent of \\(\\theta\\). (b) A second vector \\(\\mathbf{W}\\) has covariant components \\(W_\\theta = R\\cos\\theta\\), \\(W_\\phi = 0\\). Find \\(W^m\\), its squared magnitude, and the inner product \\(V^m W_m\\). (c) Suppose you change to coordinates \\((u, v) = (\\theta^2, \\phi)\\). Write the metric in the new coordinates.",
+          "solution": "**Part (a): Squared magnitude of V.**\n\\[|V|^2 = g_{mn}V^m V^n = g_{\\theta\\theta}(V^\\theta)^2 + g_{\\phi\\phi}(V^\\phi)^2 = R^2\\cdot\\frac{A^2}{R^2} + R^2\\sin^2\\theta\\cdot\\frac{B^2}{R^2\\sin^2\\theta} = A^2 + B^2\\]\nIndeed independent of \\(\\theta\\) and \\(R\\) — A and B have dimensions of length.\n\n**Part (b): W contravariant and inner products.**\nInverse metric: \\(g^{\\theta\\theta} = 1/R^2\\), \\(g^{\\phi\\phi} = 1/(R^2\\sin^2\\theta)\\).\n\\[W^\\theta = g^{\\theta\\theta}W_\\theta = \\frac{\\cos\\theta}{R}, \\quad W^\\phi = 0\\]\n\\[|W|^2 = g_{\\theta\\theta}(W^\\theta)^2 = R^2 \\cdot \\frac{\\cos^2\\theta}{R^2} = \\cos^2\\theta\\]\n\\[V^m W_m = V^\\theta W_\\theta + V^\\phi W_\\phi = \\frac{A}{R}\\cdot R\\cos\\theta + 0 = A\\cos\\theta\\]\n\n**Part (c): Metric in new coordinates.**\nWith \\(u = \\theta^2\\), we have \\(\\theta = \\sqrt{u}\\), \\(d\\theta = \\frac{1}{2\\sqrt{u}}du\\), \\(d\\phi = dv\\).\n\\[ds^2 = R^2\\left(\\frac{du^2}{4u} + \\sin^2(\\sqrt{u})\\,dv^2\\right)\\]\nSo \\(g_{uu} = R^2/(4u)\\), \\(g_{vv} = R^2\\sin^2(\\sqrt{u})\\), \\(g_{uv} = 0\\)."
+        },
+        {
+          "id": "2-E2",
+          "question": "Prove that if \\(T_{mn}\\) is a symmetric covariant tensor (i.e., \\(T_{mn} = T_{nm}\\)) and \\(A^{mn}\\) is an antisymmetric contravariant tensor (i.e., \\(A^{mn} = -A^{nm}\\)), then their full contraction \\(T_{mn}A^{mn} = 0\\). Then use this to show that for a particle with 4-velocity \\(u^\\mu = dx^\\mu/d\\tau\\) satisfying \\(g_{\\mu\\nu}u^\\mu u^\\nu = 1\\), differentiation with respect to proper time \\(\\tau\\) gives \\(g_{\\mu\\nu}u^\\mu a^\\nu = 0\\), where \\(a^\\nu = du^\\nu/d\\tau\\) is the 4-acceleration. Interpret this result physically.",
+          "solution": "**Part 1: Symmetric × antisymmetric = 0.**\nLet \\(S = T_{mn}A^{mn}\\). Using symmetry of \\(T\\) and antisymmetry of \\(A\\):\n\\[S = T_{mn}A^{mn} = T_{nm}A^{mn}\\]\nNow swap the dummy indices \\(m \\leftrightarrow n\\):\n\\[S = T_{nm}A^{mn} = T_{mn}A^{nm} = T_{mn}(-A^{mn}) = -S\\]\nSo \\(S = -S\\), hence \\(S = 0\\). □\n\n**Part 2: 4-velocity and 4-acceleration are orthogonal.**\nDifferentiate \\(g_{\\mu\\nu}u^\\mu u^\\nu = 1\\) with respect to \\(\\tau\\):\n\\[\\frac{d}{d\\tau}(g_{\\mu\\nu}u^\\mu u^\\nu) = \\frac{dg_{\\mu\\nu}}{d\\tau}u^\\mu u^\\nu + g_{\\mu\\nu}\\frac{du^\\mu}{d\\tau}u^\\nu + g_{\\mu\\nu}u^\\mu\\frac{du^\\nu}{d\\tau} = 0\\]\nFor a geodesic with covariant constancy (or using the symmetry of \\(g\\)):\n\\[0 = g_{\\mu\\nu}a^\\mu u^\\nu + g_{\\mu\\nu}u^\\mu a^\\nu = 2g_{\\mu\\nu}u^\\mu a^\\nu\\]\nTherefore \\(g_{\\mu\\nu}u^\\mu a^\\nu = 0\\).\n\n**Physical interpretation:**\nThe 4-velocity and 4-acceleration are always perpendicular in the spacetime metric. This is the relativistic analog of the fact that for uniform circular motion, velocity and acceleration are perpendicular. It ensures that the constraint \\(g_{\\mu\\nu}u^\\mu u^\\nu = 1\\) (the particle moves at a fixed 'speed' through spacetime — always along timelike paths) is preserved under evolution."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Covariant Derivatives and the Curvature Tensor",
+      "subtitle": "Parallel transport, Christoffel symbols, and the Riemann tensor",
+      "topics": [
+        {
+          "name": "The Problem of Differentiating Tensors",
+          "explanation": "Ordinary partial derivatives of tensor components do not yield tensors. A covariant derivative is constructed to transform properly under coordinate changes.",
+          "details": "If \\(V^m\\) is a contravariant vector, \\(\\partial_n V^m\\) is generally NOT a tensor — it fails the transformation law because \\(\\partial y^m/\\partial x^p\\) is itself position-dependent. The covariant derivative \\(\\nabla_n V^m = \\partial_n V^m + \\Gamma^m_{np} V^p\\) is designed to be a tensor by adding a correction term involving the Christoffel symbol \\(\\Gamma^m_{np}\\). The key property is that in Gaussian normal coordinates at a point, \\(\\Gamma^m_{np}|_P = 0\\), so the covariant derivative reduces to the ordinary partial derivative there, ensuring it measures the 'true' change of the vector."
+        },
+        {
+          "name": "Christoffel Symbols",
+          "explanation": "The Christoffel symbols \\(\\Gamma^p_{mn}\\) encode how the basis vectors of a coordinate system change from point to point. They are built from derivatives of the metric.",
+          "details": "The Christoffel symbols (connection coefficients) are:\n\\[\\Gamma^p_{mn} = \\frac{1}{2}g^{pq}\\left(\\partial_m g_{nq} + \\partial_n g_{mq} - \\partial_q g_{mn}\\right)\\]\nThey are symmetric in the lower indices: \\(\\Gamma^p_{mn} = \\Gamma^p_{nm}\\). Crucially, \\(\\Gamma^p_{mn}\\) is NOT a tensor — it can be made to vanish at any point by choosing Gaussian normal coordinates, but it cannot vanish everywhere unless the space is flat. Its non-tensorial nature is what allows it to cancel the non-tensorial part of \\(\\partial_n V^m\\)."
+        },
+        {
+          "name": "Covariant Differentiation Rules",
+          "explanation": "The covariant derivative acts on all types of tensors, satisfying the Leibniz rule, and reduces to ordinary differentiation in flat space.",
+          "details": "For a covariant vector: \\(\\nabla_m W_n = \\partial_m W_n - \\Gamma^p_{mn}W_p\\).\nFor a contravariant vector: \\(\\nabla_m V^n = \\partial_m V^n + \\Gamma^n_{mp}V^p\\).\nFor a general tensor: each upper index gets a \\(+\\Gamma\\) term, each lower index gets a \\(-\\Gamma\\) term.\nThe covariant derivative of the metric is identically zero: \\(\\nabla_m g_{np} = 0\\). This is called metric compatibility and ensures that the metric can freely pass through covariant derivatives. It is also why the Christoffel symbols are uniquely determined by the metric."
+        },
+        {
+          "name": "Parallel Transport",
+          "explanation": "A vector is parallel transported along a curve if its covariant derivative along the curve vanishes — it remains 'as constant as possible' given the curvature of the space.",
+          "details": "For a vector \\(V^n\\) transported along a curve \\(x^m(\\lambda)\\), parallel transport requires:\n\\[\\frac{DV^n}{d\\lambda} = \\frac{dV^n}{d\\lambda} + \\Gamma^n_{mp}V^p\\frac{dx^m}{d\\lambda} = 0\\]\nIn flat space with Cartesian coordinates, all Christoffel symbols vanish and this reduces to \\(dV^n/d\\lambda = 0\\): the components are constant. In curved space, even 'constant' vectors must rotate to remain parallel to themselves. Crucially, parallel transporting a vector around a closed loop returns it rotated by an angle proportional to the enclosed curvature — this is how curvature manifests physically."
+        },
+        {
+          "name": "Geodesics",
+          "explanation": "A geodesic is the straightest possible path in a curved space — equivalently, the path along which the tangent vector is parallel transported to itself, or the path that extremizes proper length/time.",
+          "details": "The geodesic equation is:\n\\[\\frac{d^2 x^n}{d\\lambda^2} + \\Gamma^n_{mp}\\frac{dx^m}{d\\lambda}\\frac{dx^p}{d\\lambda} = 0\\]\nThis is the generalization of Newton's first law to curved spacetime: a particle moves along a geodesic if no non-gravitational force acts on it. The term \\(\\Gamma^n_{mp}\\dot{x}^m\\dot{x}^p\\) plays the role of the gravitational force — but it is entirely determined by the metric, not by a separate force field. This encodes the equivalence principle: gravity is geometry."
+        },
+        {
+          "name": "The Riemann Curvature Tensor",
+          "explanation": "The Riemann tensor \\(R^p{}_{qmn}\\) measures how much a vector rotates when parallel transported around an infinitesimal closed loop. It is the fundamental diagnostic of curvature.",
+          "details": "The Riemann tensor is defined through the commutator of covariant derivatives:\n\\[[\\nabla_m, \\nabla_n]V^p = R^p{}_{qmn}V^q\\]\nExplicitly:\n\\[R^p{}_{qmn} = \\partial_m\\Gamma^p_{nq} - \\partial_n\\Gamma^p_{mq} + \\Gamma^p_{mr}\\Gamma^r_{nq} - \\Gamma^p_{nr}\\Gamma^r_{mq}\\]\nA space is flat if and only if \\(R^p{}_{qmn} = 0\\) everywhere. The Riemann tensor has 20 independent components in 4D. Its contraction \\(R_{mn} = R^p{}_{mpn}\\) is the Ricci tensor, and \\(R = g^{mn}R_{mn}\\) is the Ricci scalar — both appear in Einstein's field equations."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Christoffel symbol",
+          "latex": "\\Gamma^p_{mn} = \\frac{1}{2}g^{pq}\\left(\\partial_m g_{nq} + \\partial_n g_{mq} - \\partial_q g_{mn}\\right)",
+          "description": "The connection coefficients built from the metric and its first derivatives; vanish in Gaussian normal coordinates at a point"
+        },
+        {
+          "name": "Covariant derivative of a vector",
+          "latex": "\\nabla_m V^n = \\partial_m V^n + \\Gamma^n_{mp}V^p",
+          "description": "The covariant derivative of a contravariant vector; transforms as a tensor of rank (1,1)"
+        },
+        {
+          "name": "Geodesic equation",
+          "latex": "\\frac{d^2 x^n}{d\\lambda^2} + \\Gamma^n_{mp}\\frac{dx^m}{d\\lambda}\\frac{dx^p}{d\\lambda} = 0",
+          "description": "The equation of motion for a free particle (or light ray) in curved spacetime; the Christoffel terms represent the 'gravitational force'"
+        },
+        {
+          "name": "Parallel transport condition",
+          "latex": "\\frac{DV^n}{d\\lambda} = \\frac{dV^n}{d\\lambda} + \\Gamma^n_{mp}V^p\\frac{dx^m}{d\\lambda} = 0",
+          "description": "A vector is parallel transported along a curve if this covariant derivative along the curve vanishes"
+        },
+        {
+          "name": "Riemann curvature tensor",
+          "latex": "R^p{}_{qmn} = \\partial_m\\Gamma^p_{nq} - \\partial_n\\Gamma^p_{mq} + \\Gamma^p_{mr}\\Gamma^r_{nq} - \\Gamma^p_{nr}\\Gamma^r_{mq}",
+          "description": "The fundamental curvature tensor; vanishes everywhere if and only if the space is flat"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "3-1",
+          "question": "For the metric of polar coordinates \\(ds^2 = dr^2 + r^2 d\\phi^2\\), compute all non-zero Christoffel symbols.",
+          "difficulty": "intermediate",
+          "solution": "**Setup:** With coordinates \\(x^1 = r\\), \\(x^2 = \\phi\\), the metric components are \\(g_{11}=1\\), \\(g_{22}=r^2\\), \\(g_{12}=g_{21}=0\\). The inverse metric is \\(g^{11}=1\\), \\(g^{22}=1/r^2\\).\n\n**Formula:** \\(\\Gamma^p_{mn} = \\frac{1}{2}g^{pq}(\\partial_m g_{nq} + \\partial_n g_{mq} - \\partial_q g_{mn})\\)\n\n**Non-zero derivatives:** \\(\\partial_r g_{\\phi\\phi} = \\partial_r(r^2) = 2r\\). All other derivatives of the metric components are zero.\n\n**Computing each symbol:**\n\n\\(\\Gamma^r_{\\phi\\phi}\\): Using \\(p=r\\), \\(m=n=\\phi\\):\n\\[\\Gamma^r_{\\phi\\phi} = \\frac{1}{2}g^{rr}(\\partial_\\phi g_{\\phi r} + \\partial_\\phi g_{\\phi r} - \\partial_r g_{\\phi\\phi}) = \\frac{1}{2}(1)(0+0-2r) = -r\\]\n\n\\(\\Gamma^\\phi_{r\\phi} = \\Gamma^\\phi_{\\phi r}\\): Using \\(p=\\phi\\), \\(m=r\\), \\(n=\\phi\\):\n\\[\\Gamma^\\phi_{r\\phi} = \\frac{1}{2}g^{\\phi\\phi}(\\partial_r g_{\\phi\\phi} + \\partial_\\phi g_{r\\phi} - \\partial_\\phi g_{r\\phi}) = \\frac{1}{2}\\cdot\\frac{1}{r^2}\\cdot 2r = \\frac{1}{r}\\]\n\n**All other symbols are zero.**\n\n**Summary:** \\(\\Gamma^r_{\\phi\\phi} = -r\\), \\(\\Gamma^\\phi_{r\\phi} = \\Gamma^\\phi_{\\phi r} = 1/r\\). These have a clear geometric meaning: \\(\\Gamma^r_{\\phi\\phi}=-r\\) gives rise to the centripetal term in polar-coordinate equations of motion, and \\(\\Gamma^\\phi_{r\\phi}=1/r\\) accounts for the spreading of radial lines.",
+          "hint": "Most of the 8 Christoffel symbols vanish. Only terms involving \\(\\partial_r g_{\\phi\\phi} = 2r\\) survive."
+        },
+        {
+          "id": "3-2",
+          "question": "Using the Christoffel symbols computed for 2D polar coordinates (\\(\\Gamma^r_{\\phi\\phi} = -r\\), \\(\\Gamma^\\phi_{r\\phi} = 1/r\\)), write out the geodesic equations for \\(r(\\lambda)\\) and \\(\\phi(\\lambda)\\). Show that \\(L = r^2 \\dot{\\phi}\\) is conserved along a geodesic, and find the Cartesian equation of a straight line in polar coordinates.",
+          "difficulty": "intermediate",
+          "solution": "**Geodesic equations:**\nFor \\(n=r\\): \\(\\ddot{r} + \\Gamma^r_{\\phi\\phi}\\dot{\\phi}^2 = 0\\)\n\\[\\ddot{r} - r\\dot{\\phi}^2 = 0 \\tag{1}\\]\nFor \\(n=\\phi\\): \\(\\ddot{\\phi} + 2\\Gamma^\\phi_{r\\phi}\\dot{r}\\dot{\\phi} = 0\\)\n\\[\\ddot{\\phi} + \\frac{2}{r}\\dot{r}\\dot{\\phi} = 0 \\tag{2}\\]\n\n**Conservation of \\(L = r^2\\dot{\\phi}\\):**\n\\[\\dot{L} = 2r\\dot{r}\\dot{\\phi} + r^2\\ddot{\\phi} = r(2\\dot{r}\\dot{\\phi} + r\\ddot{\\phi})\\]\nMultiplying equation (2) by \\(r\\): \\(r\\ddot{\\phi} + 2\\dot{r}\\dot{\\phi}/r \\cdot r = r\\ddot{\\phi} + 2\\dot{r}\\dot{\\phi} = 0\\), so \\(\\dot{L} = 0\\). ✓\n\n**Recovering straight lines:**\nA straight line in Cartesian coordinates is \\(y = mx + b\\), i.e., \\(r\\sin\\phi = m r\\cos\\phi + b\\).\nDividing by \\(r\\): \\(\\sin\\phi = m\\cos\\phi + b/r\\), so \\(r = b/(\\sin\\phi - m\\cos\\phi)\\).\nPlugging this into equations (1) and (2) and using \\(L = r^2\\dot{\\phi} = \\text{const}\\) (from above), one can verify these satisfy the geodesic equations, confirming that straight lines in Cartesian coordinates are geodesics of flat space in any coordinate system.",
+          "hint": "Equation (2) can be written as \\(\\frac{d}{d\\lambda}(r^2\\dot{\\phi}) = 0\\) by the product rule. Angular momentum is conserved because the metric has no \\(\\phi\\)-dependence."
+        },
+        {
+          "id": "3-3",
+          "question": "Explain why the Riemann tensor must vanish in a flat space. Specifically: (a) In Cartesian coordinates on a flat plane, show all Christoffel symbols are zero. (b) Argue from the transformation properties that if \\(R^p{}_{qmn}=0\\) in one coordinate system, it vanishes in all coordinate systems. (c) What does it mean physically if \\(R^p{}_{qmn}\\neq 0\\) at some point?",
+          "difficulty": "beginner",
+          "solution": "**Part (a): Cartesian coordinates.**\nIn Cartesian coordinates, \\(g_{mn} = \\delta_{mn}\\) (all components 0 or 1, independent of position). Therefore \\(\\partial_p g_{mn} = 0\\) for all \\(p, m, n\\). Since the Christoffel symbols are:\n\\[\\Gamma^p_{mn} = \\frac{1}{2}g^{pq}(\\partial_m g_{nq} + \\partial_n g_{mq} - \\partial_q g_{mn}) = 0\\]\nAll Christoffel symbols vanish identically throughout the space.\n\n**Part (b): Tensorial nature.**\nThe Riemann tensor is a genuine tensor (it transforms with factors of \\(\\partial y/\\partial x\\)). A tensor that is zero in one basis is zero in every basis: if \\(T = 0\\) in coordinates \\(x\\), then \\(T'_{\\ldots} = (\\partial x/\\partial y)\\cdots T_{\\ldots} = 0\\) in any other coordinates \\(y\\). Therefore if \\(R^p{}_{qmn} = 0\\) in Cartesian coordinates (where all Christoffels vanish), then \\(R^p{}_{qmn} = 0\\) in every coordinate system.\n\n**Part (c): Physical meaning of non-zero Riemann tensor.**\nNon-zero curvature means that:\n1. **Parallel transport is path-dependent**: transporting a vector around a closed loop changes its direction, by an amount proportional to the curvature enclosed.\n2. **Tidal forces exist**: nearby freely-falling particles accelerate toward or away from each other (geodesic deviation).\n3. **No global flat coordinates exist**: you cannot find any coordinate system in which \\(g_{mn}=\\delta_{mn}\\) everywhere in the region.\n4. In GR: genuine gravity is present (not just a coordinate artifact), caused by mass-energy via Einstein's equations.",
+          "hint": "The key is that the Riemann tensor is a genuine tensor — 'zero tensor' is a coordinate-independent statement. Non-zero curvature is the signature of genuine gravity that cannot be transformed away."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "3-E1",
+          "question": "Consider the 2-sphere of radius \\(R\\) with metric \\(ds^2 = R^2(d\\theta^2 + \\sin^2\\theta\\,d\\phi^2)\\). (a) Compute all non-zero Christoffel symbols. (b) Write the geodesic equations. Show that great circles (\\(\\phi = \\text{const}\\) and equator \\(\\theta = \\pi/2\\)) satisfy them. (c) A vector \\(V^\\theta = 1\\), \\(V^\\phi = 0\\) is parallel transported around the equator (\\(\\theta = \\pi/2\\)) from \\(\\phi=0\\) to \\(\\phi=2\\pi\\). Find the final components of the vector. What does the result tell you about the curvature?",
+          "solution": "**Part (a): Christoffel symbols.**\n\\(g_{\\theta\\theta}=R^2\\), \\(g_{\\phi\\phi}=R^2\\sin^2\\theta\\), inverse: \\(g^{\\theta\\theta}=1/R^2\\), \\(g^{\\phi\\phi}=1/(R^2\\sin^2\\theta)\\).\n\nNon-zero derivatives: \\(\\partial_\\theta g_{\\phi\\phi} = 2R^2\\sin\\theta\\cos\\theta\\).\n\n\\[\\Gamma^\\theta_{\\phi\\phi} = -\\frac{1}{2}g^{\\theta\\theta}\\partial_\\theta g_{\\phi\\phi} = -\\frac{1}{2}\\cdot\\frac{1}{R^2}\\cdot 2R^2\\sin\\theta\\cos\\theta = -\\sin\\theta\\cos\\theta\\]\n\\[\\Gamma^\\phi_{\\theta\\phi} = \\Gamma^\\phi_{\\phi\\theta} = \\frac{1}{2}g^{\\phi\\phi}\\partial_\\theta g_{\\phi\\phi} = \\frac{\\cos\\theta}{\\sin\\theta} = \\cot\\theta\\]\n\n**Part (b): Geodesic equations and verification.**\nGeodessic \\(\\theta\\)-equation: \\(\\ddot\\theta - \\sin\\theta\\cos\\theta\\,\\dot\\phi^2 = 0\\).\nGeodessic \\(\\phi\\)-equation: \\(\\ddot\\phi + 2\\cot\\theta\\,\\dot\\theta\\dot\\phi = 0\\).\n\nFor \\(\\theta = \\text{const}\\): \\(\\dot\\theta=0\\), \\(\\ddot\\theta=0\\). Theta eq: \\(0 = \\sin\\theta\\cos\\theta\\,\\dot\\phi^2\\). This is satisfied only if \\(\\theta = \\pi/2\\) (equator) or \\(\\theta=0,\\pi\\) (poles). The equator IS a geodesic; other latitude circles are not.\n\nFor \\(\\phi = \\text{const}\\): \\(\\dot\\phi=0\\), \\(\\ddot\\phi=0\\). Both equations give \\(\\ddot\\theta=0\\), \\(\\theta = \\theta_0 + \\omega\\lambda\\). These are great circles (meridians). ✓\n\n**Part (c): Parallel transport around equator.**\nAt \\(\\theta=\\pi/2\\), \\(\\cot(\\pi/2)=0\\), so \\(\\Gamma^\\phi_{\\theta\\phi}=0\\) there.\nThe parallel transport equations with \\(\\dot\\phi = 1/R\\) (unit speed), \\(\\dot\\theta=0\\):\n\\[\\dot{V}^\\theta + \\Gamma^\\theta_{\\phi\\phi}\\dot\\phi\\, V^\\phi = \\dot{V}^\\theta + (-1)\\cdot\\frac{1}{R}\\cdot V^\\phi = 0\\]\n\\[\\dot{V}^\\phi + \\Gamma^\\phi_{\\phi\\phi}\\dot\\phi\\, V^\\phi + \\Gamma^\\phi_{\\theta\\phi}\\dot\\phi\\, V^\\theta = \\dot{V}^\\phi + 0 + 0 = 0\\]\nSo \\(\\dot{V}^\\phi = 0\\) and \\(\\dot{V}^\\theta = V^\\phi/R = 0\\).\nThe components are *constant* around the equator: final \\(V^\\theta=1\\), \\(V^\\phi=0\\). The vector returns to itself!\n\nHowever, if transported along a *different* path (e.g., pole-equator-back), it would return rotated. This path-dependence is the signature of curvature."
+        },
+        {
+          "id": "3-E2",
+          "question": "Derive the covariant derivative of a covariant vector \\(W_n\\) by demanding that \\(\\nabla_m(V^n W_n)\\) satisfies the Leibniz rule and that \\(V^n W_n\\) is a scalar (so \\(\\nabla_m(V^n W_n) = \\partial_m(V^n W_n)\\)). Then verify that \\(\\nabla_m g_{np} = 0\\) (metric compatibility) given the definition of \\(\\Gamma\\).",
+          "solution": "**Derivation of covariant derivative of \\(W_n\\):**\n\nSince \\(f = V^n W_n\\) is a scalar: \\(\\nabla_m f = \\partial_m f\\).\nBy the Leibniz rule:\n\\[\\partial_m(V^n W_n) = (\\nabla_m V^n) W_n + V^n(\\nabla_m W_n)\\]\n\\[(\\partial_m V^n + \\Gamma^n_{mp}V^p) W_n + V^n(\\nabla_m W_n) = \\partial_m(V^n W_n)\\]\nExpanding the left side:\n\\[W_n\\partial_m V^n + \\Gamma^n_{mp}V^p W_n + V^n\\nabla_m W_n = V^n\\partial_m W_n + W_n\\partial_m V^n\\]\nCancelling \\(W_n \\partial_m V^n\\) from both sides:\n\\[\\Gamma^n_{mp}V^p W_n + V^n\\nabla_m W_n = V^n\\partial_m W_n\\]\nRelabeling the dummy index in the first term (\\(n \\to p'\\), \\(p \\to n'\\)):\n\\[\\Gamma^p_{mn}V^n W_p + V^n\\nabla_m W_n = V^n\\partial_m W_n\\]\n\\[V^n(\\nabla_m W_n - \\partial_m W_n + \\Gamma^p_{mn}W_p) = 0\\]\nSince this must hold for all \\(V^n\\):\n\\[\\boxed{\\nabla_m W_n = \\partial_m W_n - \\Gamma^p_{mn}W_p}\\]\n\n**Metric compatibility \\(\\nabla_m g_{np} = 0\\):**\n\\[\\nabla_m g_{np} = \\partial_m g_{np} - \\Gamma^q_{mn}g_{qp} - \\Gamma^q_{mp}g_{nq}\\]\nSubstituting \\(\\Gamma^q_{mn} = \\frac{1}{2}g^{qr}(\\partial_m g_{nr} + \\partial_n g_{mr} - \\partial_r g_{mn})\\):\n\\[\\Gamma^q_{mn}g_{qp} = \\frac{1}{2}\\delta^r_p(\\partial_m g_{nr} + \\partial_n g_{mr} - \\partial_r g_{mn}) = \\frac{1}{2}(\\partial_m g_{np} + \\partial_n g_{mp} - \\partial_p g_{mn})\\]\nSimilarly \\(\\Gamma^q_{mp}g_{nq} = \\frac{1}{2}(\\partial_m g_{np} + \\partial_p g_{mn} - \\partial_n g_{mp})\\).\nAdding: \\(\\Gamma^q_{mn}g_{qp} + \\Gamma^q_{mp}g_{nq} = \\partial_m g_{np}\\).\nSo \\(\\nabla_m g_{np} = \\partial_m g_{np} - \\partial_m g_{np} = 0\\). □"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Spacetime Metrics and Geodesics in General Relativity",
+      "subtitle": "From Minkowski spacetime to the geodesic equation and Newtonian gravity as a limit",
+      "topics": [
+        {
+          "name": "Minkowski Spacetime and its Metric",
+          "explanation": "Special relativity is encoded in the Minkowski metric with signature \\((-,+,+,+)\\). The sign difference between time and space distinguishes timelike, spacelike, and lightlike intervals.",
+          "details": "The Minkowski metric is \\(\\eta_{\\mu\\nu} = \\text{diag}(-1,+1,+1,+1)\\) (in the conventions used by Susskind). The proper time between events is \\(d\\tau^2 = dt^2 - c^{-2}(dx^2+dy^2+dz^2)\\). An interval with \\(d\\tau^2 > 0\\) is timelike (inside the light cone); \\(d\\tau^2 < 0\\) is spacelike (outside); \\(d\\tau^2 = 0\\) is lightlike (on the cone). The invariant signature — one negative, three positive eigenvalues — is a physical requirement: one dimension of time, three of space. In GR, \\(g_{\\mu\\nu}(x)\\) replaces \\(\\eta_{\\mu\\nu}\\) but must have the same signature at every point."
+        },
+        {
+          "name": "The Geodesic as the Equation of Motion",
+          "explanation": "In GR, particles free from non-gravitational forces move along geodesics of the spacetime metric. The geodesic equation replaces Newton's second law, with the Christoffel symbols playing the role of the gravitational force.",
+          "details": "The spacetime geodesic equation is:\n\\[\\frac{d^2 x^\\mu}{d\\tau^2} + \\Gamma^\\mu_{\\nu\\sigma}\\frac{dx^\\nu}{d\\tau}\\frac{dx^\\sigma}{d\\tau} = 0\\]\nHere \\(\\tau\\) is proper time. The Christoffel terms \\(\\Gamma^\\mu_{\\nu\\sigma}\\dot x^\\nu \\dot x^\\sigma\\) are the gravitational accelerations in disguise — they vanish in freely-falling (Gaussian normal) coordinates, which is the mathematical expression of the equivalence principle. An equivalent formulation: geodesics extremize the proper time \\(\\int d\\tau\\) between two events."
+        },
+        {
+          "name": "The Lagrangian Approach to Geodesics",
+          "explanation": "Geodesics can be derived by treating the action \\(S = -m\\int d\\tau\\) as a variational principle. This yields the Euler-Lagrange equations, which are equivalent to the geodesic equation but often easier to compute.",
+          "details": "The action for a particle of mass \\(m\\) is \\(S = -m\\int\\sqrt{-g_{\\mu\\nu}\\dot x^\\mu \\dot x^\\nu}\\,dt\\). The Lagrangian is \\(\\mathcal{L} = -m\\sqrt{-g_{\\mu\\nu}\\dot x^\\mu \\dot x^\\nu}\\). Applying the Euler-Lagrange equations \\(\\frac{d}{dt}\\frac{\\partial\\mathcal{L}}{\\partial\\dot x^\\mu} = \\frac{\\partial\\mathcal{L}}{\\partial x^\\mu}\\) yields the geodesic equation. Conservation laws (e.g., energy, angular momentum) arise when \\(g_{\\mu\\nu}\\) is independent of a coordinate — a direct application of Noether's theorem. This is the most practical way to compute particle orbits in GR."
+        },
+        {
+          "name": "Newtonian Gravity as the Weak-Field, Slow-Motion Limit",
+          "explanation": "Newton's law of gravity is recovered from GR when the gravitational field is weak and particles move slowly compared to light.",
+          "details": "For a weak field, write \\(g_{tt} \\approx -(1 + 2\\Phi/c^2)\\), \\(g_{ij} \\approx \\delta_{ij}\\). The geodesic equation for slow motion (\\(\\dot x^i/c \\ll \\dot t\\)) reduces to \\(\\ddot{x}^i \\approx -\\partial_i\\Phi\\). Comparing with Newton's equation \\(\\ddot{x}^i = -\\partial_i\\Phi\\) shows that the Newtonian potential \\(\\Phi\\) is encoded in the \\(tt\\)-component of the metric: \\(g_{tt} = -(1 + 2\\Phi/c^2)\\). This identification becomes exact in the linearized theory and is the basis for interpreting the Schwarzschild metric."
+        },
+        {
+          "name": "The Schwarzschild Metric (First Look)",
+          "explanation": "The exact solution for the spacetime outside a spherically symmetric mass leads to the Schwarzschild metric, whose form reveals both the Newtonian limit and new relativistic effects.",
+          "details": "The Schwarzschild metric is:\n\\[d\\tau^2 = \\left(1-\\frac{2GM}{rc^2}\\right)dt^2 - \\left(1-\\frac{2GM}{rc^2}\\right)^{-1}\\frac{dr^2}{c^2} - \\frac{r^2}{c^2}d\\Omega^2\\]\nHere \\(d\\Omega^2 = d\\theta^2+\\sin^2\\theta\\,d\\phi^2\\) is the metric of the unit sphere. Far from the source (\\(r\\to\\infty\\)), it reduces to flat Minkowski spacetime. The factor \\((1-2GM/rc^2)\\) generalizes the Newtonian potential. At \\(r=r_s = 2GM/c^2\\) (the Schwarzschild radius), the \\(tt\\)-component vanishes and the \\(rr\\)-component diverges — signaling the horizon."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Minkowski metric",
+          "latex": "\\eta_{\\mu\\nu} = \\mathrm{diag}(-1, +1, +1, +1)",
+          "description": "The metric of flat spacetime in inertial Cartesian coordinates; the starting point for special relativity"
+        },
+        {
+          "name": "Spacetime geodesic equation",
+          "latex": "\\frac{d^2 x^\\mu}{d\\tau^2} + \\Gamma^\\mu_{\\nu\\sigma}\\frac{dx^\\nu}{d\\tau}\\frac{dx^\\sigma}{d\\tau} = 0",
+          "description": "The equation of motion for a particle in curved spacetime; replaces Newton's second law"
+        },
+        {
+          "name": "Newtonian metric identification",
+          "latex": "g_{tt} \\approx -\\left(1 + \\frac{2\\Phi}{c^2}\\right)",
+          "description": "In the weak-field, slow-motion limit, the time-time component of the metric encodes the Newtonian gravitational potential"
+        },
+        {
+          "name": "Schwarzschild metric",
+          "latex": "d\\tau^2 = \\left(1-\\frac{2GM}{rc^2}\\right)dt^2 - \\left(1-\\frac{2GM}{rc^2}\\right)^{-1}\\frac{dr^2}{c^2} - \\frac{r^2d\\Omega^2}{c^2}",
+          "description": "The exact metric outside a spherically symmetric, non-rotating, uncharged mass; characterized by a single parameter M"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "4-1",
+          "question": "For a particle moving in the Schwarzschild geometry at a constant radius \\(r\\) (i.e., \\(dr=d\\theta=0\\)), on the equatorial plane \\(\\theta=\\pi/2\\), compute the ratio of proper time elapsed to coordinate time: \\(d\\tau/dt\\). Evaluate this for \\(r = 10r_s\\) where \\(r_s = 2GM/c^2\\). By what percentage does the particle's clock run slow compared to a clock at infinity?",
+          "difficulty": "beginner",
+          "solution": "**Setup:**\nWith \\(dr=d\\theta=0\\) and on the equatorial plane:\n\\[d\\tau^2 = \\left(1-\\frac{r_s}{r}\\right)dt^2 - \\frac{r^2 d\\phi^2}{c^2}\\]\nFor a particle at fixed \\(r\\) (also \\(d\\phi=0\\) for a stationary clock):\n\\[d\\tau^2 = \\left(1-\\frac{r_s}{r}\\right)dt^2\\]\n\\[\\frac{d\\tau}{dt} = \\sqrt{1-\\frac{r_s}{r}}\\]\n\n**At \\(r = 10r_s\\):**\n\\[\\frac{d\\tau}{dt} = \\sqrt{1-\\frac{1}{10}} = \\sqrt{0.9} \\approx 0.9487\\]\n\n**Interpretation:**\nThe clock at \\(r=10r_s\\) runs at \\(\\approx 94.87\\%\\) of the rate of a clock at infinity. It runs slow by \\(\\approx 5.1\\%\\). This is gravitational time dilation — clocks run slower deeper in a gravitational well.",
+          "hint": "Set \\(dr = d\\phi = 0\\) in the Schwarzschild metric and solve for \\(d\\tau/dt\\)."
+        },
+        {
+          "id": "4-2",
+          "question": "Using the Lagrangian approach for the Schwarzschild geometry, identify two conserved quantities from the symmetries of the metric: the energy \\(E\\) (from time-translation symmetry) and angular momentum \\(L\\) (from azimuthal symmetry). Write their explicit expressions as functions of \\(dt/d\\tau\\) and \\(d\\phi/d\\tau\\) for a particle on the equatorial plane.",
+          "difficulty": "intermediate",
+          "solution": "**Lagrangian:**\nFor a timelike geodesic on the equatorial plane (\\(\\theta=\\pi/2\\), \\(dr\\neq 0\\)):\n\\[\\mathcal{L} = -m\\sqrt{\\left(1-\\frac{r_s}{r}\\right)\\dot t^2 - \\left(1-\\frac{r_s}{r}\\right)^{-1}\\dot r^2 - r^2\\dot\\phi^2}\\]\nwhere dots denote \\(d/d\\tau\\). (We use the reparametrization freedom to set \\(\\mathcal{L}=-m\\).)\n\n**Energy (\\(t\\) is cyclic):**\nThe canonical momentum conjugate to \\(t\\) is:\n\\[p_t = \\frac{\\partial\\mathcal{L}}{\\partial\\dot t} = -m\\left(1-\\frac{r_s}{r}\\right)\\dot t\\]\nBy Noether's theorem, since \\(\\partial\\mathcal{L}/\\partial t = 0\\), \\(p_t\\) is conserved. Define \\(E = -p_t/m\\):\n\\[E = \\left(1-\\frac{r_s}{r}\\right)\\frac{dt}{d\\tau}\\]\n\n**Angular momentum (\\(\\phi\\) is cyclic):**\nThe canonical momentum conjugate to \\(\\phi\\) is:\n\\[p_\\phi = \\frac{\\partial\\mathcal{L}}{\\partial\\dot\\phi} = mr^2\\dot\\phi\\]\nDefine \\(L = p_\\phi/m\\):\n\\[L = r^2\\frac{d\\phi}{d\\tau}\\]\n\n**Physical meaning:** \\(E\\) is the specific energy (energy per unit mass, including rest mass). Far from the black hole, \\(E \\to dt/d\\tau \\approx 1\\) for a stationary particle. \\(L\\) is the specific angular momentum, conserved because spacetime is spherically symmetric.",
+          "hint": "A cyclic coordinate is one that does not appear explicitly in \\(g_{\\mu\\nu}\\). For Schwarzschild, \\(t\\) and \\(\\phi\\) are cyclic, giving conserved energy and angular momentum."
+        },
+        {
+          "id": "4-3",
+          "question": "Show that in the weak-field, slow-motion limit, the geodesic equation for a particle in the metric \\(ds^2 = -(1+2\\Phi/c^2)c^2dt^2 + dx^2 + dy^2 + dz^2\\) reduces to Newton's equation \\(\\ddot{\\mathbf{x}} = -\\nabla\\Phi\\).",
+          "difficulty": "intermediate",
+          "solution": "**Step 1: Identify the non-zero Christoffel symbols.**\nThe metric is \\(g_{tt} = -(1+2\\Phi/c^2)\\), \\(g_{ij} = \\delta_{ij}\\). Only derivatives of \\(g_{tt}\\) are non-zero: \\(\\partial_i g_{tt} = -(2/c^2)\\partial_i\\Phi\\).\n\nThe relevant Christoffel symbol is:\n\\[\\Gamma^i_{tt} = -\\frac{1}{2}g^{ij}\\partial_j g_{tt} = -\\frac{1}{2}\\delta^{ij}\\cdot\\left(-\\frac{2}{c^2}\\right)\\partial_j\\Phi = \\frac{1}{c^2}\\partial^i\\Phi\\]\n\n**Step 2: Write the geodesic equation for spatial components.**\n\\[\\frac{d^2 x^i}{d\\tau^2} + \\Gamma^i_{tt}\\left(\\frac{dt}{d\\tau}\\right)^2 + 2\\Gamma^i_{tj}\\frac{dt}{d\\tau}\\frac{dx^j}{d\\tau} + \\Gamma^i_{jk}\\frac{dx^j}{d\\tau}\\frac{dx^k}{d\\tau} = 0\\]\n\n**Step 3: Slow motion approximation.**\nFor slow motion, \\(|d\\mathbf{x}/d\\tau| \\ll c|dt/d\\tau|\\), so only the \\(\\Gamma^i_{tt}(dt/d\\tau)^2\\) term survives.\nAlso, for weak fields, \\(\\tau \\approx t\\) and \\(dt/d\\tau \\approx 1\\):\n\\[\\frac{d^2 x^i}{dt^2} + \\frac{1}{c^2}\\partial^i\\Phi\\cdot c^2 = 0\\]\n\\[\\ddot{x}^i = -\\partial^i\\Phi\\]\n\nThis is Newton's equation \\(\\ddot{\\mathbf{x}} = -\\nabla\\Phi\\). The factor of \\(c^2\\) from \\((dt/d\\tau)^2 \\approx c^2\\) (in SI units) and \\(\\Gamma^i_{tt}\\propto 1/c^2\\) combine to give the Newtonian result.",
+          "hint": "In the slow-motion limit, the term \\(\\Gamma^i_{tt}(dt/d\\tau)^2\\) dominates all others because \\(dt/d\\tau \\approx c\\) in SI units while \\(dx^j/d\\tau \\ll c\\)."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "4-E1",
+          "question": "Derive the effective potential for radial motion in the Schwarzschild geometry. Specifically, using the two conserved quantities \\(E = (1-r_s/r)\\dot t\\) and \\(L = r^2\\dot\\phi\\) and the constraint \\(g_{\\mu\\nu}u^\\mu u^\\nu = 1\\), derive the equation \\(\\frac{1}{2}\\dot r^2 + V_{\\text{eff}}(r) = \\text{const}\\) and identify \\(V_{\\text{eff}}\\). Discuss the locations and stability of circular orbits for massive particles.",
+          "solution": "**Step 1: Constraint equation.**\nFor a timelike geodesic with \\(c=1\\):\n\\[\\left(1-\\frac{r_s}{r}\\right)\\dot t^2 - \\left(1-\\frac{r_s}{r}\\right)^{-1}\\dot r^2 - r^2\\dot\\phi^2 = 1\\]\n\n**Step 2: Substitute conserved quantities.**\nFrom \\(E = (1-r_s/r)\\dot t\\): \\(\\dot t = E/(1-r_s/r)\\).\nFrom \\(L = r^2\\dot\\phi\\): \\(\\dot\\phi = L/r^2\\).\n\n\\[\\frac{E^2}{1-r_s/r} - \\left(1-\\frac{r_s}{r}\\right)^{-1}\\dot r^2 - \\frac{L^2}{r^2} = 1\\]\n\n**Step 3: Rearrange.**\nMultiply through by \\((1-r_s/r)\\):\n\\[E^2 - \\dot r^2 - \\frac{L^2}{r^2}\\left(1-\\frac{r_s}{r}\\right) = 1-\\frac{r_s}{r}\\]\n\\[\\frac{1}{2}\\dot r^2 = \\frac{E^2-1}{2} + \\frac{GM}{r} - \\frac{L^2}{2r^2} + \\frac{GML^2}{r^3}\\]\n\nSo:\n\\[V_{\\text{eff}}(r) = -\\frac{GM}{r} + \\frac{L^2}{2r^2} - \\frac{GML^2}{r^3}\\]\n\n(The first two terms are the Newtonian potential and centrifugal barrier; the last is a purely relativistic correction.)\n\n**Circular orbits:** Require \\(\\dot r = 0\\) and \\(\\ddot r = 0\\), hence \\(V'_{\\text{eff}}(r_c) = 0\\):\n\\[\\frac{GM}{r_c^2} - \\frac{L^2}{r_c^3} + \\frac{3GML^2}{r_c^4} = 0\\]\nSolving: \\(r_c = \\frac{L^2}{2GM}\\left(1 \\pm \\sqrt{1 - 12G^2M^2/L^2}\\right)\\).\nReal solutions exist only for \\(L^2 \\geq 12G^2M^2\\), so the minimum circular orbit is at \\(r_c = 3r_s = 6GM\\). Below this, no stable circular orbits exist (the innermost stable circular orbit, ISCO)."
+        },
+        {
+          "id": "4-E2",
+          "question": "A satellite is in a circular orbit at Schwarzschild radius \\(r \\gg r_s\\). (a) Using the geodesic equation / Lagrangian approach, find the orbital angular velocity \\(d\\phi/dt\\) as a function of \\(r\\). Compare to the Newtonian result \\(\\Omega_{\\text{Newton}} = \\sqrt{GM/r^3}\\). (b) Find the proper time for one orbit versus the coordinate time period \\(T = 2\\pi/\\Omega\\). (c) A second identical satellite is stationary at the same \\(r\\) but not orbiting. Which clock runs faster?",
+          "solution": "**Part (a): Orbital angular velocity.**\nFrom the Lagrangian, the conserved energy is \\(E = (1-r_s/r)\\dot t\\) and angular momentum \\(L = r^2\\dot\\phi\\).\nFor a circular orbit, the effective potential condition \\(dV_\\text{eff}/dr = 0\\) (or equivalently the \\(r\\)-geodesic equation with \\(\\ddot r = 0\\)) gives:\n\\[\\Omega = \\frac{d\\phi}{dt} = \\frac{\\dot\\phi}{\\dot t} = \\sqrt{\\frac{GM}{r^3}} = \\Omega_{\\text{Newton}}\\]\nSurprisingly, this is *identical* to the Newtonian result! (This is sometimes called Kepler's third law in GR for circular orbits.)\n\n**Part (b): Proper time vs coordinate time.**\nFor the orbiting satellite:\n\\[\\frac{d\\tau_{\\text{orbit}}}{dt} = \\sqrt{g_{\\mu\\nu}\\dot x^\\mu \\dot x^\\nu/\\dot t^2} = \\sqrt{\\left(1-\\frac{r_s}{r}\\right) - r^2\\Omega^2} = \\sqrt{1-\\frac{3GM}{rc^2}}\\]\nSo one orbital period in proper time is:\n\\[\\tau_{\\text{orbit}} = T\\sqrt{1-\\frac{3GM}{rc^2}}\\]\n\n**Part (c): Which runs faster?**\nThe stationary satellite has:\n\\[\\frac{d\\tau_{\\text{static}}}{dt} = \\sqrt{1-\\frac{r_s}{r}} = \\sqrt{1-\\frac{2GM}{rc^2}}\\]\nComparing: \\(\\sqrt{1-3GM/rc^2} < \\sqrt{1-2GM/rc^2}\\) (assuming \\(r \\gg r_s\\) so both are less than 1).\nThe stationary satellite's clock runs *faster* than the orbiting one. The orbiting satellite has an additional time dilation due to its velocity (the \\(-r^2\\Omega^2\\) term). This is the GR version of the twin paradox: the orbiting twin is always accelerating, so time comparisons are unambiguous."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The Schwarzschild Metric and Particle Orbits",
+      "subtitle": "Geodesics in curved spacetime, photon orbits, and the structure of the Schwarzschild solution",
+      "topics": [
+        {
+          "name": "Timelike, Spacelike, and Lightlike Intervals",
+          "explanation": "In spacetime, intervals (or vectors) are classified by the sign of \\(d\\tau^2\\) into timelike (inside the light cone), spacelike (outside), or lightlike (on the cone). This classification is coordinate-independent.",
+          "details": "For any interval, \\(d\\tau^2 = g_{\\mu\\nu}dx^\\mu dx^\\nu\\). If \\(d\\tau^2 > 0\\): timelike — massive particles follow such paths; the proper time \\(d\\tau\\) is real. If \\(d\\tau^2 < 0\\): spacelike — no causal connection possible; proper distance \\(ds = \\sqrt{-d\\tau^2}\\) is real. If \\(d\\tau^2 = 0\\): lightlike — the path of massless particles like photons. The Minkowski metric has signature \\((-,+,+,+)\\): one negative eigenvalue (time) and three positive (space). The invariant structure of the light cone separates events into those that can causally influence each other and those that cannot."
+        },
+        {
+          "name": "The Schwarzschild Metric Structure",
+          "explanation": "The Schwarzschild metric describes spacetime outside a spherically symmetric mass. It has two special radii: the singularity (\\(r=0\\)) and the Schwarzschild radius / horizon (\\(r=r_s\\)).",
+          "details": "Setting \\(c=1\\):\n\\[d\\tau^2 = \\left(1-\\frac{2GM}{r}\\right)dt^2 - \\left(1-\\frac{2GM}{r}\\right)^{-1}dr^2 - r^2d\\Omega^2\\]\nAt large \\(r\\): reduces to flat Minkowski spacetime. At \\(r = r_s = 2GM\\): the \\(g_{tt}\\) component vanishes and \\(g_{rr}\\)  diverges — this is a coordinate singularity, not a physical one. At \\(r=0\\): a physical singularity (curvature diverges)."
+        },
+        {
+          "name": "Curvature at the Horizon",
+          "explanation": "The curvature at the Schwarzschild horizon scales as \\(1/r_s^2\\), meaning large black holes have small tidal forces at their horizons while small black holes have large tidal forces.",
+          "details": "The Riemann curvature tensor components scale as \\(R \\sim 1/r_s^2 = 1/(2GM)^2\\). A black hole of mass \\(M = 10 M_\\odot\\) has \\(r_s \\sim 30\\,\\text{km}\\) and very large tidal forces at the horizon. A supermassive black hole with \\(M = 10^9 M_\\odot\\) has \\(r_s \\sim 3\\times 10^{12}\\,\\text{m}\\) and almost negligible tidal forces — an infalling observer would not notice crossing the horizon. The singularity at \\(r=0\\) always has infinite curvature."
+        },
+        {
+          "name": "Circular Photon Orbits",
+          "explanation": "Photons can orbit in unstable circular orbits at \\(r = 3GM\\) (in units \\(c=1\\)), outside the Schwarzschild radius. This is the photon sphere.",
+          "details": "For a photon (zero rest mass), the action is proportional to the affine parameter \\(\\lambda\\), and the geodesic is found from the limit \\(m \\to 0\\) by using \\(L/m\\) and \\(E/m\\) separately. For circular orbits, the effective potential extremum gives \\(r_{\\text{photon}} = 3GM = \\tfrac{3}{2}r_s\\). This orbit is unstable — any perturbation causes the photon to spiral in or escape. It is observable as a 'photon ring' in images of black holes."
+        },
+        {
+          "name": "Coordinate Time vs. Proper Time near Black Holes",
+          "explanation": "An infalling observer crosses the horizon in finite proper time but takes infinite coordinate time (as seen by a distant observer). Both descriptions are correct but refer to different notions of time.",
+          "details": "For an observer falling radially from rest at infinity, proper time to reach the horizon is:\n\\[\\tau_{\\text{horizon}} = \\frac{\\pi r_s}{2}\\]\n(finite). But the Schwarzschild coordinate time diverges as \\(t \\to \\infty\\) as \\(r \\to r_s\\). This apparent paradox is resolved by recognizing that \\(t\\) is the time of a distant static observer, while \\(\\tau\\) is the time experienced by the infaller. Light emitted by the infaller becomes infinitely redshifted as seen from outside, while from the infaller's perspective nothing special happens at the horizon."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Schwarzschild metric (simplified coordinates with \\(2GM=1\\))",
+          "latex": "d\\tau^2 = \\left(1-\\frac{1}{r}\\right)dt^2 - \\left(1-\\frac{1}{r}\\right)^{-1}dr^2 - r^2 d\\Omega^2",
+          "description": "The Schwarzschild metric in units where \\(2GM=1\\), making the horizon at \\(r=1\\)"
+        },
+        {
+          "name": "Curvature scale at horizon",
+          "latex": "R_{\\mu\\nu\\rho\\sigma} \\sim \\frac{1}{r_s^2} = \\frac{1}{(2GM)^2}",
+          "description": "Tidal forces (curvature) at the horizon are inversely proportional to the square of the Schwarzschild radius; bigger black holes are gentler"
+        },
+        {
+          "name": "Photon circular orbit radius",
+          "latex": "r_{\\text{photon}} = 3GM = \\frac{3}{2}r_s",
+          "description": "The radius of the (unstable) circular photon orbit in the Schwarzschild geometry"
+        },
+        {
+          "name": "Gravitational redshift",
+          "latex": "\\frac{f_{\\text{received}}}{f_{\\text{emitted}}} = \\sqrt{\\frac{1-r_s/r_{\\text{emit}}}{1-r_s/r_{\\text{receive}}}}",
+          "description": "Frequency ratio for a photon traveling between two Schwarzschild radii; a photon climbing out of a gravity well is redshifted"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "5-1",
+          "question": "A photon is emitted radially outward from \\(r = 4GM\\) in the Schwarzschild geometry. (a) What is the coordinate speed \\(dr/dt\\) at the point of emission? (b) What is the proper speed (\\(dr/d\\tau\\)) for a co-located, momentarily-stationary observer? (c) Does the coordinate speed of light depend on position? What does this imply about the coordinate system?",
+          "difficulty": "beginner",
+          "solution": "**Part (a): Coordinate speed of light.**\nFor a radially outgoing photon, \\(d\\tau^2 = 0\\) and \\(d\\Omega = 0\\):\n\\[0 = \\left(1-\\frac{2GM}{r}\\right)dt^2 - \\left(1-\\frac{2GM}{r}\\right)^{-1}dr^2\\]\n\\[\\left(\\frac{dr}{dt}\\right)^2 = \\left(1-\\frac{2GM}{r}\\right)^2\\]\n\\[\\frac{dr}{dt} = 1-\\frac{2GM}{r} = 1-\\frac{1}{2} = \\frac{1}{2}\\quad (\\text{at } r=4GM)\\]\n\n**Part (b): Proper speed.**\nFor a momentarily stationary observer, \\(d\\tau = \\sqrt{1-2GM/r}\\,dt = \\sqrt{1/2}\\,dt\\). The proper spatial distance is \\(dl = dr/\\sqrt{1-2GM/r} = 2dr\\) (from the \\(g_{rr}\\) term). So:\n\\[\\frac{dl}{d\\tau} = \\frac{2\\,dr}{\\sqrt{1/2}\\,dt} = \\frac{2\\cdot(1/2)}{1/\\sqrt{2}} = \\sqrt{2}? \\]\nLet's redo: \\(dl/dt = \\frac{dr/dt}{\\sqrt{g_{rr}}^{-1}}= \\frac{dr}{dt}\\cdot\\frac{1}{\\sqrt{1-2GM/r}}\\cdot... \\) Actually, in the local frame: local speed = \\((dr/d\\tau)_{\\text{local}} = 1\\) for light. This is the content of the equivalence principle — locally, light always travels at \\(c=1\\).\n\n**Part (c): Implication.**\nYes, the coordinate speed \\(dr/dt\\) depends on \\(r\\) and goes to zero as \\(r\\to r_s\\). This is NOT a physical slowdown of light — it is an artifact of the Schwarzschild coordinates. Local observers always measure \\(c\\) for the speed of light. The coordinate speed approaching zero near the horizon is why distant observers see infalling objects 'freeze' at the horizon.",
+          "hint": "Set \\(d\\tau=0\\) for a photon and \\(d\\theta=d\\phi=0\\) for radial motion."
+        },
+        {
+          "id": "5-2",
+          "question": "Compute the gravitational redshift of a photon emitted from the surface of the Earth (\\(R_{\\oplus} = 6.4\\times10^6\\,\\text{m}\\), \\(M_{\\oplus} = 6\\times10^{24}\\,\\text{kg}\\)) and received far away in space. Express the fractional frequency shift \\(\\Delta f/f_0\\) numerically.",
+          "difficulty": "beginner",
+          "solution": "**Formula:**\n\\[\\frac{f_{\\infty}}{f_0} = \\sqrt{1-\\frac{2GM_\\oplus}{R_\\oplus c^2}}\\approx 1-\\frac{GM_\\oplus}{R_\\oplus c^2}\\quad(\\text{weak field}),\\]\nso \\(\\Delta f/f_0 = -GM_\\oplus/(R_\\oplus c^2)\\).\n\n**Numerical evaluation:**\n\\[\\frac{GM_\\oplus}{R_\\oplus c^2} = \\frac{6.67\\times10^{-11}\\times6\\times10^{24}}{6.4\\times10^6\\times(3\\times10^8)^2}\\]\n\\[= \\frac{4\\times10^{14}}{5.76\\times10^{23}} \\approx 6.9\\times10^{-10}\\]\n\n**Result:**\n\\[\\frac{\\Delta f}{f_0} \\approx -6.9\\times10^{-10}\\]\n\nThe photon is redshifted by about \\(7\\times10^{-10}\\), or 0.07 parts per billion. This tiny shift has been measured in Pound-Rebka type experiments on Earth (using the Mössbauer effect) and must be corrected for in GPS satellites.",
+          "hint": "Use the weak-field approximation \\(\\sqrt{1-x} \\approx 1-x/2\\) for \\(x \\ll 1\\)."
+        },
+        {
+          "id": "5-3",
+          "question": "A massive particle falls radially into a Schwarzschild black hole from rest at infinity. (a) Show that the conserved energy per unit mass is \\(E=(1-r_s/r)(dt/d\\tau)=1\\). (b) Use the normalization \\(g_{\\mu\\nu}u^\\mu u^\\nu = 1\\) to derive \\(\\dot r = -\\sqrt{r_s/r}\\) (negative for infall). (c) Integrate to find the proper time to fall from \\(r_0\\) to \\(r=0\\). Show it is finite.",
+          "difficulty": "advanced",
+          "solution": "**Part (a): Energy.**\nFrom rest at infinity: \\(u^\\mu = (dt/d\\tau, 0, 0, 0)\\) at \\(r\\to\\infty\\), and \\(g_{tt}\\to -1\\), so \\(d\\tau/dt\\to 1\\). The conserved energy is \\(E = (1-r_s/r)\\dot t\\). At \\(r\\to\\infty\\): \\(E = 1\\cdot 1 = 1\\). Since \\(E\\) is conserved: \\(E=1\\) everywhere. Hence \\(\\dot t = 1/(1-r_s/r)\\).\n\n**Part (b): Radial velocity.**\nUsing \\(g_{\\mu\\nu}u^\\mu u^\\nu = 1\\) with \\(L=0\\) (radial motion):\n\\[(1-r_s/r)\\dot t^2 - (1-r_s/r)^{-1}\\dot r^2 = 1\\]\nSubstitute \\(\\dot t = 1/(1-r_s/r)\\):\n\\[\\frac{1}{1-r_s/r} - \\frac{\\dot r^2}{1-r_s/r} = 1\\]\n\\[\\dot r^2 = \\frac{r_s}{r}\\]\n\\[\\dot r = -\\sqrt{\\frac{r_s}{r}}\\quad(\\text{infall, negative sign})\\]\n\n**Part (c): Proper time to singularity.**\n\\[d\\tau = -\\frac{dr}{\\dot r} = \\sqrt{\\frac{r}{r_s}}\\,dr\\]\n\\[\\tau_{\\text{total}} = \\int_{r_0}^0 -\\sqrt{\\frac{r}{r_s}}\\,dr = \\int_0^{r_0}\\sqrt{\\frac{r}{r_s}}\\,dr = \\frac{1}{\\sqrt{r_s}}\\cdot\\frac{2}{3}r^{3/2}\\Big|_0^{r_0} = \\frac{2r_0^{3/2}}{3\\sqrt{r_s}}\\]\n\nThis is finite! For the black hole center starting from the horizon (\\(r_0 = r_s\\)):\n\\[\\tau = \\frac{2r_s}{3} = \\frac{4GM}{3}\\]\nThe infalling observer reaches the singularity in finite proper time, even though a distant observer never sees them cross the horizon.",
+          "hint": "Step (b) requires substituting the expression for \\(\\dot t\\) from the conservation law into the metric normalization condition."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "5-E1",
+          "question": "A spaceship hovers at constant \\(r = 4GM\\) in the Schwarzschild geometry. It emits light pulses at proper time intervals \\(\\Delta\\tau_{\\text{emit}} = 1\\,\\text{s}\\). A distant observer at \\(r\\to\\infty\\) receives these pulses. (a) Find the coordinate time interval between emission events. (b) Find the coordinate time interval between reception events. (c) Compute the redshift \\(z = \\Delta\\lambda/\\lambda\\) (note \\(1+z = f_{\\text{emit}}/f_{\\text{receive}}\\)). (d) Now suppose the spaceship falls freely (geodesic). How does the redshift compare to the hovering case as the ship approaches the horizon?",
+          "solution": "**Part (a): Coordinate time between emissions.**\nFor a hovering ship (\\(dr=d\\phi=0\\)): \\(d\\tau = \\sqrt{1-r_s/r}\\,dt\\), so:\n\\[\\Delta t_{\\text{emit}} = \\frac{\\Delta\\tau}{\\sqrt{1-r_s/r}} = \\frac{1}{\\sqrt{1-1/2}} = \\sqrt{2}\\,\\text{s}\\]\n\n**Part (b): Coordinate time between receptions.**\nIn Schwarzschild geometry, radially outgoing light moves at \\(dr/dt = 1-r_s/r\\). Two pulses emitted at the same \\(r\\) but different times: the coordinate time interval between pulses is preserved as they travel outward (since the metric is static), so \\(\\Delta t_{\\text{receive}} = \\Delta t_{\\text{emit}} = \\sqrt{2}\\,\\text{s}\\).\n\n**Part (c): Redshift.**\nFor a hovering emitter and distant receiver:\n\\[1+z = \\frac{f_{\\text{emit}}}{f_{\\text{receive}}} = \\frac{\\Delta\\tau_{\\text{receive}}}{\\Delta\\tau_{\\text{emit}}} = \\frac{\\Delta t_{\\text{receive}}}{\\Delta t_{\\text{emit}}} \\cdot \\frac{\\sqrt{1-r_s/r_{\\infty}}}{\\sqrt{1-r_s/r_{\\text{emit}}}} = 1 \\cdot \\frac{1}{\\sqrt{1/2}} = \\sqrt{2}\\]\nSo \\(z = \\sqrt{2}-1 \\approx 0.414\\).\n\n**Part (d): Freely falling case.**\nFor a freely falling emitter, there is an additional Doppler shift (the ship is moving toward the singularity, away from the distant observer). As \\(r\\to r_s\\), the gravitational redshift \\(\\sim 1/\\sqrt{1-r_s/r}\\to\\infty\\). For a hovering observer this diverges. But for a freely falling observer, the ship's velocity also contributes a blueshift toward the black hole that partially cancels the gravitational redshift. As shown by detailed calculation, pulses are *still* infinitely redshifted in coordinate time, but from the infaller's perspective, they emit only a finite number of pulses before reaching the horizon."
+        },
+        {
+          "id": "5-E2",
+          "question": "Derive the orbital period of a circular geodesic orbit at Schwarzschild radius \\(r\\) for a massive particle, as measured by: (a) a distant observer (coordinate period \\(T\\)); (b) the orbiting particle (proper period \\(T_{\\text{proper}}\\)). Express the ratio \\(T_{\\text{proper}}/T\\) and evaluate it for \\(r = 6GM\\) (the ISCO). Identify the two effects contributing to \\(T_{\\text{proper}} < T\\).",
+          "solution": "**Part (a): Coordinate period.**\nFrom the geodesic equations (or Lagrangian conservation), the angular velocity is:\n\\[\\Omega = \\frac{d\\phi}{dt} = \\sqrt{\\frac{GM}{r^3}}\\]\nCoordinate period: \\(T = 2\\pi/\\Omega = 2\\pi\\sqrt{r^3/GM}\\) (identical to Kepler!).\n\n**Part (b): Proper period.**\nFor a circular orbit (\\(dr=d\\theta=0\\), \\(\\theta=\\pi/2\\)):\n\\[\\frac{d\\tau}{dt} = \\sqrt{\\left(1-\\frac{r_s}{r}\\right) - r^2\\Omega^2} = \\sqrt{1-\\frac{2GM}{r}-\\frac{GM}{r}} = \\sqrt{1-\\frac{3GM}{r}}\\]\nSo \\(T_{\\text{proper}} = T\\sqrt{1-3GM/r}\\).\n\n**At ISCO, \\(r = 6GM\\):**\n\\[T_{\\text{proper}}/T = \\sqrt{1-\\frac{3GM}{6GM}} = \\sqrt{1-\\frac{1}{2}} = \\frac{1}{\\sqrt{2}} \\approx 0.707\\]\n\n**Two effects:**\n1. **Gravitational time dilation**: The orbiting particle is in a gravitational potential \\(\\Phi = -GM/r\\), which slows its clock by \\(\\sqrt{1-2GM/r}\\).\n2. **Kinematic (velocity) time dilation**: The particle moves at velocity \\(v=r\\Omega=\\sqrt{GM/r}\\), which slows its clock by \\(\\sqrt{1-v^2} \\approx \\sqrt{1-GM/r}\\).\n\nCombined: \\(\\sqrt{(1-2GM/r)(1-GM/r)} \\approx \\sqrt{1-3GM/r}\\) to first order in \\(GM/r\\)."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Black Holes: The Horizon and Interior",
+      "subtitle": "The Schwarzschild black hole in Kruskal coordinates, infalling observers, and the singularity",
+      "topics": [
+        {
+          "name": "The Horizon as a Coordinate Singularity",
+          "explanation": "The apparent divergence of the Schwarzschild metric at \\(r = r_s\\) is not a physical singularity but an artifact of the coordinate system. The geometry is perfectly smooth there.",
+          "details": "The Riemann curvature tensor components are finite at \\(r = r_s\\). The metric components \\(g_{tt}=0\\) and \\(g_{rr}\\to\\infty\\) there simply reflect that Schwarzschild \\(t\\) and \\(r\\) are badly behaved coordinates at the horizon. By contrast, at \\(r=0\\), the curvature invariant \\(R_{\\mu\\nu\\rho\\sigma}R^{\\mu\\nu\\rho\\sigma} \\propto M^2/r^6\\) truly diverges — this is the physical singularity. The key lesson: physical predictions must not depend on the choice of coordinates."
+        },
+        {
+          "name": "Kruskal-Szekeres Coordinates",
+          "explanation": "Kruskal coordinates \\((T,X)\\) are the maximal analytic extension of the Schwarzschild solution, removing the coordinate singularity at the horizon and revealing the full global structure of the black hole.",
+          "details": "Setting \\(2GM=1\\) for simplicity, Kruskal coordinates are related to Schwarzschild by:\n\\[T^2 - X^2 = (1-r)e^r, \\quad \\tanh(t/2) = T/X\\]\nThe metric in Kruskal coordinates: \\(ds^2 = \\frac{4}{r}e^{-r}(-dT^2+dX^2) + r^2 d\\Omega^2\\).\nIn these coordinates: the horizon is at \\(T = \\pm X\\) (45-degree lines), \\(r=0\\) is the hyperbola \\(T^2-X^2=1\\), and the metric is perfectly smooth at the horizon. Light rays travel at 45 degrees. The full diagram has four quadrants: region I (exterior), region II (interior/future), region III (a 'past interior'), and region IV (another exterior — the white hole/mirror universe)."
+        },
+        {
+          "name": "The Causal Structure and the Event Horizon",
+          "explanation": "The event horizon is a null surface that separates the region that can send signals to infinity from the region that cannot. It is a global, not a local, concept.",
+          "details": "In the Kruskal diagram, the event horizon is the null surface at \\(T=X\\) (future horizon). Any event inside the horizon (region II) has future light cone entirely contained within region II — no causal curve can escape to region I. This is the defining property of a black hole. An infalling observer crosses the horizon in finite proper time and notices nothing locally special (equivalence principle), but cannot send signals back. The time coordinate \\(t\\) in the exterior region runs along curves of constant \\(T/X\\), accumulating near the horizon as \\(t\\to\\infty\\) — hence a distant observer never sees the infaller cross."
+        },
+        {
+          "name": "The Singularity as a Future Boundary",
+          "explanation": "The singularity at \\(r=0\\) in the Kruskal diagram appears as a spacelike surface in the future, not a point in space. This makes it unavoidable for any infaller.",
+          "details": "In Kruskal coordinates, \\(r=0\\) is the spacelike hyperbola \\(T^2-X^2=1\\) in the future. Every timelike trajectory inside the horizon must eventually hit this surface — it is as inescapable as tomorrow. Unlike a point singularity in Newtonian gravity, there is no way to avoid it by steering, since it is 'in the future' in every direction available to the infaller. This reflects the extreme bending of light cones near the singularity."
+        },
+        {
+          "name": "Wormholes and the Einstein-Rosen Bridge",
+          "explanation": "The maximally extended Schwarzschild solution contains a wormhole (Einstein-Rosen bridge) connecting two exterior regions, but it is not traversable — the bridge pinches off before anything can cross it.",
+          "details": "On a constant-time slice through the Kruskal diagram, the spatial geometry has two asymptotically flat regions connected by a throat of minimum radius \\(r_s\\). This is the Einstein-Rosen bridge. However, the throat is dynamic — it expands to radius \\(r_s\\) and then collapses to zero before any signal can cross from one side to the other. The 'white hole' (region III, past singularity) and the mirror exterior (region IV) have no physical significance for a real black hole formed by gravitational collapse."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Kruskal metric",
+          "latex": "ds^2 = \\frac{32G^3M^3}{r}e^{-r/2GM}(-dT^2+dX^2) + r^2d\\Omega^2",
+          "description": "The Schwarzschild metric in Kruskal-Szekeres coordinates; smooth at the horizon, with light rays at 45 degrees"
+        },
+        {
+          "name": "Kruskal-Schwarzschild relation",
+          "latex": "T^2 - X^2 = -\\left(\\frac{r}{2GM}-1\\right)e^{r/2GM}",
+          "description": "Relates Kruskal coordinate radius to Schwarzschild r; the horizon is at T²=X², the singularity at T²-X²=1"
+        },
+        {
+          "name": "Rindler metric near horizon",
+          "latex": "ds^2 \\approx \\rho^2 d\\omega^2 - d\\rho^2 - dY^2 - dZ^2",
+          "description": "Very near the horizon, the Schwarzschild geometry looks like flat Minkowski space in Rindler (accelerated) coordinates"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "6-1",
+          "question": "An astronaut falls freely into a Schwarzschild black hole of mass \\(M = 10 M_\\odot\\) (where \\(M_\\odot = 2\\times10^{30}\\,\\text{kg}\\)). (a) Compute the Schwarzschild radius \\(r_s\\). (b) What is the curvature (in units of \\(1/\\text{m}^2\\)) at the horizon? (c) What tidal force (acceleration difference per meter of body length) does the astronaut feel at the horizon? Should we be worried?",
+          "difficulty": "intermediate",
+          "solution": "**Part (a): Schwarzschild radius.**\n\\[r_s = \\frac{2GM}{c^2} = \\frac{2\\times6.67\\times10^{-11}\\times10\\times2\\times10^{30}}{(3\\times10^8)^2} = \\frac{2.67\\times10^{21}}{9\\times10^{16}} \\approx 29.6\\,\\text{km}\\]\n\n**Part (b): Curvature at horizon.**\n\\[R \\sim \\frac{1}{r_s^2} = \\frac{1}{(29.6\\times10^3)^2} \\approx \\frac{1}{8.76\\times10^8} \\approx 1.14\\times10^{-9}\\,\\text{m}^{-2}\\]\n\n**Part (c): Tidal force.**\nThe tidal acceleration across a distance \\(l = 2\\,\\text{m}\\) (body length) at the horizon scales as:\n\\[\\Delta a \\sim \\frac{c^2}{r_s^2}\\cdot l = \\frac{(3\\times10^8)^2}{(29.6\\times10^3)^2}\\times 2 \\approx \\frac{9\\times10^{16}}{8.76\\times10^8}\\times 2 \\approx 2\\times10^8\\,\\text{m/s}^2\\]\nThis is about \\(2\\times10^7\\,g\\) — extremely lethal! A stellar-mass black hole would spaghettify the astronaut well before the horizon.\n\n**Comparison for supermassive black hole (\\(M = 10^9 M_\\odot\\)):**\n\\(r_s \\sim 3\\times10^{12}\\,\\text{m}\\), \\(\\Delta a \\sim 9\\times10^{16}/(9\\times10^{24})\\times 2 \\approx 2\\times10^{-8}\\,\\text{m/s}^2\\). For a supermassive black hole, you'd barely notice crossing the horizon!",
+          "hint": "Tidal acceleration scales as \\(\\Delta g \\sim (GM/r_s^3)\\cdot l = c^2 l/r_s^2\\). Use \\(c^2/r_s^2\\) as the curvature scale."
+        },
+        {
+          "id": "6-2",
+          "question": "In the Kruskal diagram (with \\(2GM=1\\)), an astronaut at rest at \\(X=2\\), \\(T=0\\) (exterior region, \\(r=r_1>1\\)) sends a light signal toward the black hole (in the \\(-X\\) direction). (a) Write the equation for the light ray's trajectory in Kruskal coordinates. (b) Does this light ray eventually hit the singularity \\(T^2-X^2=1\\)? (c) What is the maximum \\(X\\)-coordinate of signals that can escape from the interior (region II) to the exterior (region I)?",
+          "difficulty": "advanced",
+          "solution": "**Part (a): Light ray trajectory.**\nIn Kruskal coordinates, light moves at 45 degrees. An ingoing light ray from \\((T_0, X_0) = (0, 2)\\) toward decreasing \\(X\\):\n\\[T = T_0 + (X_0 - X) = 0 + (2-X) = 2-X\\]\nOr: \\(T + X = 2\\) (constant for ingoing light in Kruskal convention).\n\n**Part (b): Does it hit the singularity?**\nThe singularity is \\(T^2 - X^2 = 1\\). Substituting \\(T = 2-X\\):\n\\[(2-X)^2 - X^2 = 1 \\Rightarrow 4 - 4X + X^2 - X^2 = 1 \\Rightarrow X = \\frac{3}{4}\\]\nAt this point, \\(T = 2 - 3/4 = 5/4\\). Since \\(T^2-X^2 = (5/4)^2-(3/4)^2 = 25/16-9/16 = 1\\). ✓\n\nYes, the ingoing light ray hits the singularity at \\((T,X) = (5/4, 3/4)\\).\n\n**Part (c): Maximum X from interior.**\nThe event horizon is the surface \\(T = X\\) (future horizon), \\(T = -X\\) (past horizon). Signals from region II can only reach region I if they travel in the \\(+X\\) direction. But the 'exit' to region I is along the future horizon \\(T=X\\). Light from interior event \\((T_1, X_1)\\) with \\(T_1 > X_1 > 0\\) (in region II) propagates at 45°. A rightward signal from \\((T_1,X_1)\\) has \\(T = T_1 + (X-X_1)\\), reaching region I when \\(T = X\\): \\(T_1 + X - X_1 = X\\), which gives \\(T_1 = X_1\\). This means only events on the horizon \\(T=X\\) can send signals to region I. All events in region II (\\(T>X\\)) are causally disconnected from region I. The maximum \\(X\\) for escaping signals is \\(X = T\\): points on the horizon itself.",
+          "hint": "In Kruskal coordinates, ingoing light rays have \\(T+X = \\text{const}\\) and outgoing have \\(T-X=\\text{const}\\)."
+        },
+        {
+          "id": "6-3",
+          "question": "A static observer outside a black hole sees an infalling astronaut's clock slow down and freeze at the horizon. However, the astronaut falls through in finite proper time. Resolve this apparent paradox using the concept of the event horizon as a surface of infinite redshift.",
+          "difficulty": "intermediate",
+          "solution": "**Setup:**\nLet the astronaut emit light pulses at equal proper time intervals \\(\\delta\\tau\\). The distant observer receives these pulses at intervals \\(\\delta t_{\\text{receive}}\\).\n\n**Near the horizon:**\nA pulse emitted at Schwarzschild coordinate \\(r = r_s + \\epsilon\\) (just outside the horizon) has gravitational redshift:\n\\[\\frac{\\delta t_{\\text{receive}}}{\\delta\\tau} \\approx \\frac{1}{\\sqrt{1-r_s/r}} \\approx \\frac{1}{\\sqrt{\\epsilon/r_s}} \\to \\infty \\text{ as } \\epsilon\\to 0\\]\n\nThe Doppler contribution from the falling astronaut partially cancels this (infaller moving away reduces frequency) but not completely — the redshift still diverges.\n\n**Resolution:**\nThe two descriptions are consistent:\n- **From the astronaut's frame:** The proper time to reach the horizon is finite: \\(\\tau \\sim \\frac{4GM}{3}\\) for a fall from rest. The astronaut notices nothing special locally at the horizon (equivalence principle).\n- **From the distant observer's frame:** The light pulses become exponentially redshifted. Infinitely many pulses are emitted before the astronaut reaches the horizon, but they are received over infinite coordinate time. The observer never actually sees the astronaut cross but instead sees them fade away asymptotically.\n\n**Key insight:** The disagreement is because \\(t\\) (coordinate time) and \\(\\tau\\) (proper time) are genuinely different quantities. There is no paradox — both observers are correct in their respective reference frames. The event horizon is a global structure; it is not locally special.",
+          "hint": "Gravitational redshift of a photon emitted at position \\(r\\) is \\(f_{\\infty}/f_{\\text{emit}} = \\sqrt{1-r_s/r}\\). As \\(r\\to r_s\\), this ratio goes to zero (infinite redshift)."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "6-E1",
+          "question": "In the Kruskal diagram of the maximally extended Schwarzschild spacetime, identify all four regions and the surfaces bounding them. Then: (a) Show that a signal from region III (past interior) can reach region I (exterior) but not vice versa — hence region III is a 'white hole'. (b) Show that no signal from region I can reach region IV (mirror exterior). (c) Explain why regions III and IV are physically irrelevant for a real black hole formed by stellar collapse.",
+          "solution": "**Region identification:**\n- Region I: Exterior (\\(X > |T|\\), \\(r > r_s\\)). Accessible to distant observers.\n- Region II: Black hole interior (\\(T > |X|\\)). Inescapable; bounded by future singularity.\n- Region III: White hole interior (\\(T < -|X|\\)). Past interior.\n- Region IV: Mirror exterior (\\(X < -|T|\\)). Second asymptotically flat region.\n\nBoundaries: Future horizon (\\(T=X>0\\)); past horizon (\\(T=-X<0\\)); singularity \\(T^2-X^2=1\\).\n\n**(a) White hole (Region III → I):**\nLight from region III (say \\((T_1,X_1)\\) with \\(T_1 < -|X_1|\\)) can travel outward. A rightward light ray: \\(T-X = c_1 < 0\\). This reaches \\(X\\to+\\infty\\) in region I. So signals from III can reach I. ✓\nConversely, signals from I into III would need to travel backward in time (\\(T\\) decreasing), which is impossible on timelike/causal curves. So I cannot signal III.\n\n**(b) I cannot signal IV:**\nRegion I and IV are separated by both the future and past horizons. Any signal from I would need to cross the past horizon (\\(T=-X\\)) going *backward in time*, or the future horizon in the wrong direction. Both are impossible on causal (non-spacelike) curves.\n\n**(c) Real black holes:**\nThe maximally extended solution is a mathematical idealization valid for an eternal black hole existing for all of time. A real stellar black hole forms at a finite time \\(t_0\\). The spacetime only has regions I and II after \\(t_0\\), with the rest of the diagram (III and IV) replaced by the interior of the collapsing star. Region III would require matter emerging from a past singularity (a white hole), which is time-reversed and physically unmotivated. Region IV is causally disconnected from region I and has no bearing on observable physics."
+        },
+        {
+          "id": "6-E2",
+          "question": "Near the Schwarzschild horizon (\\(r \\approx r_s\\)), show that the metric takes the Rindler form \\(ds^2 = \\rho^2 d\\omega^2 - d\\rho^2 - dY^2 - dZ^2\\) by introducing appropriate coordinates. Identify \\(\\rho\\) as proper distance from the horizon and \\(\\omega\\) as a dimensionless time. What is the physical acceleration of an observer at constant \\(\\rho\\)?",
+          "solution": "**Near-horizon expansion:**\nWrite \\(r = r_s(1+\\epsilon)\\) for small \\(\\epsilon\\). The metric (suppressing angular part):\n\\[ds^2 \\approx \\epsilon\\,dt^2 - \\frac{r_s^2 dr^2}{\\epsilon r_s^2}\\cdot\\frac{1}{r_s^{-1}}\\approx \\epsilon\\,dt^2 - r_s^2\\frac{d\\epsilon^2}{4\\epsilon}\\]\nLet \\(\\rho^2 = 4r_s^2\\epsilon\\), so \\(\\rho = 2r_s\\sqrt{\\epsilon}\\) and \\(d\\rho = r_s/\\sqrt{\\epsilon}\\,d\\epsilon\\). Then \\(\\epsilon = \\rho^2/(4r_s^2)\\) and:\n\\[\\epsilon\\,dt^2 = \\frac{\\rho^2}{4r_s^2}dt^2,\\quad r_s^2\\frac{d\\epsilon^2}{4\\epsilon} = \\frac{r_s^2}{4}\\cdot\\frac{\\rho^{-2}r_s^{-2}}{r_s}\\cdot d\\rho^2\\cdot r_s^2 \\to d\\rho^2\\]\n\nDefining \\(\\omega = t/(2r_s)\\) (dimensionless time):\n\\[ds^2 = \\rho^2 d\\omega^2 - d\\rho^2 - r_s^2 d\\Omega^2\\]\n(locally flat in the 2D \\((\\omega,\\rho)\\) subspace).\n\n**Physical interpretation:**\n\\(\\rho\\) is proper distance from the horizon (\\(\\rho=0\\) at \\(r=r_s\\)). \\(\\omega\\) is Rindler time, identified with the angular coordinate of a hyperbolic rotation in flat spacetime. This is exactly Minkowski space in Rindler coordinates, confirming the horizon is smooth.\n\n**Physical acceleration:**\nA static observer at \\(\\rho = \\text{const}\\) in Rindler coordinates has proper acceleration \\(a = 1/\\rho\\). In Schwarzschild coordinates: \\(a = c^2/(4GM\\sqrt{\\epsilon}) = c^2/(2r_s\\epsilon^{1/2}) \\cdot... \\rightarrow 1/(2r_s)\\) at the horizon (surface gravity \\(\\kappa = c^4/(4GM)\\)). This diverges as \\(\\rho\\to 0\\): an observer must accelerate infinitely hard to hover at the horizon."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Kruskal Coordinates and Penrose Diagrams",
+      "subtitle": "Global causal structure, compactification, and spacetime diagrams of black holes",
+      "topics": [
+        {
+          "name": "Kruskal Coordinates in Detail",
+          "explanation": "Kruskal-Szekeres coordinates provide a smooth, maximally extended description of the Schwarzschild spacetime, revealing the full causal structure with light rays at 45 degrees everywhere.",
+          "details": "Starting from the rescaled Schwarzschild metric (with \\(r_s=1\\)), define the proper distance from the horizon \\(\\rho\\) and dimensionless time \\(\\omega = t/2\\). The metric near the horizon becomes \\(\\rho^2 d\\omega^2 - d\\rho^2\\). Introduce 'Cartesian-like' Kruskal coordinates: \\(T = \\rho\\sinh\\omega\\), \\(X = \\rho\\cosh\\omega\\). Then \\(T^2 - X^2 = -\\rho^2\\) and \\(d(T^2-X^2) = \\rho^2 d\\omega^2 - d\\rho^2\\). Extended globally: the metric is \\(\\propto e^{-r}(-dT^2+dX^2)/r + r^2 d\\Omega^2\\), smooth everywhere except \\(r=0\\)."
+        },
+        {
+          "name": "Penrose Diagrams",
+          "explanation": "A Penrose (Carter-Penrose) diagram is a conformal compactification of spacetime that fits the entire infinite spacetime onto a finite region while preserving the 45-degree light cone structure.",
+          "details": "The key transformation is \\(u^\\pm = \\tanh(T\\pm X)\\) (or hyperbolic tangent of lightlike coordinates). This maps infinity to finite values. The resulting diagram: (1) all light rays still travel at 45 degrees, (2) the entire spacetime is mapped to a finite triangle (for flat space) or a square (for Schwarzschild), (3) timelike infinity (\\(i^+, i^-\\)), spacelike infinity (\\(i^0\\)), and null infinity (\\(\\mathcal{I}^\\pm\\)) are all on the boundary. This allows 'seeing' all of spacetime at once and is invaluable for identifying causal structure."
+        },
+        {
+          "name": "Penrose Diagram of Flat Spacetime",
+          "explanation": "Flat Minkowski spacetime compactifies to a triangular region with distinct boundaries representing spatial, timelike, and null infinities.",
+          "details": "Using lightlike coordinates \\(u^\\pm = T \\pm X\\) (where \\(X\\geq 0\\) for radial polar coordinates), and the map \\(U^\\pm = \\arctan(u^\\pm)\\in(-\\pi/2,\\pi/2)\\), the boundaries are:\n- \\(i^+\\): future timelike infinity (\\(U^+=U^-=\\pi/2\\)) — where all massive particles end\n- \\(i^-\\): past timelike infinity (\\(U^+= U^-= -\\pi/2\\)) — where all massive particles begin\n- \\(i^0\\): spatial infinity (\\(U^+= -U^-=\\pi/2\\)) — where all spacelike surfaces end\n- \\(\\mathcal{I}^+\\): future null infinity — where all light rays end\n- \\(\\mathcal{I}^-\\): past null infinity — where all light rays begin"
+        },
+        {
+          "name": "Penrose Diagram of the Schwarzschild Black Hole",
+          "explanation": "The Penrose diagram of the Schwarzschild spacetime is a square, with the four Kruskal regions mapped to four quadrants, and the singularity appearing as a spacelike line at the top.",
+          "details": "The Schwarzschild Penrose diagram has: Region I (right triangle — exterior), Region II (top triangle — black hole interior), Region III (bottom triangle — white hole), Region IV (left triangle — mirror exterior). The future singularity is a spacelike line at the top. The event horizon is the diagonal from lower-left to upper-right corner. Any trajectory in region II that is less than 45 degrees from horizontal must hit the top singularity — nothing can escape. For a real (collapsing) black hole, regions III and IV are replaced by the stellar interior; only regions I and II are physically relevant."
+        },
+        {
+          "name": "Formation of Black Holes",
+          "explanation": "A real black hole forms from gravitational collapse. The Penrose diagram shows the collapsing star, the horizon forming at a finite time, and the singularity forming inside.",
+          "details": "For a collapsing spherical shell of matter, the Penrose diagram shows: the interior of the shell has flat Minkowski geometry; the exterior has Schwarzschild geometry; the shell's worldline is a timelike curve. The horizon forms inside the shell (not at the surface) and expands outward. Once the shell's surface passes inside the horizon, nothing can escape. The singularity forms at a later time. Crucially, the white hole (region III) and mirror universe (region IV) do not exist in this physical scenario — they are artifacts of the eternal, non-dynamical solution."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Conformal compactification map",
+          "latex": "U^{\\pm} = \\arctan\\left(T \\pm X\\right)",
+          "description": "Maps all of flat Minkowski spacetime into the finite range \\(U^\\pm \\in (-\\pi/2, \\pi/2)\\), used to construct Penrose diagrams"
+        },
+        {
+          "name": "Kruskal metric (simplified)",
+          "latex": "ds^2 = F(r)(-dT^2 + dX^2) + r^2 d\\Omega^2",
+          "description": "The Schwarzschild metric in Kruskal form; \\(F(r) = \\frac{4}{r}e^{-r}\\) (with \\(r_s=1\\)); light rays travel at 45 degrees"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "7-1",
+          "question": "On a Penrose diagram of the Schwarzschild black hole, draw the worldline of: (a) an observer hovering at constant \\(r = 3GM\\) forever; (b) an observer who starts far away and falls freely into the black hole; (c) a light signal sent from the hovering observer toward the center. For each, state which quadrants the trajectory passes through and whether it hits the singularity.",
+          "difficulty": "beginner",
+          "solution": "**Part (a): Hovering observer at \\(r = 3GM\\).**\nIn Kruskal coordinates, constant \\(r\\) is a hyperbola \\(T^2 - X^2 = \\text{const} < 0\\). The observer stays in region I. Their trajectory is a hyperbola from \\(i^-\\) (past timelike infinity, bottom) to \\(i^+\\) (future timelike infinity, top). It approaches the horizon \\(T=X\\) asymptotically from below as \\(T\\to+\\infty\\) but never crosses it. Does **not** hit the singularity.\n\n**Part (b): Freely falling observer.**\nThe infaller starts in region I (large \\(X\\), small \\(T\\)), moves toward the center, crosses the horizon \\(T=X\\) at some point (entering region II), then must travel upward in the Kruskal diagram (since all future-directed timelike paths in region II tend toward increasing \\(T\\)) and eventually **hits the singularity** \\(T^2-X^2=1\\). The crossing of the horizon is just a point on their worldline with nothing locally special.\n\n**Part (c): Light signal toward center.**\nA leftward (inward) radial light ray in Kruskal coordinates travels along \\(T + X = \\text{const}\\) (a 45-degree line going up-left). From \\((T_0, X_0)\\) in region I, it enters region II (crosses the horizon), then as a 45-degree line in region II it **hits the singularity** at some \\((T_s, X_s)\\) with \\(T_s^2-X_s^2=1\\). The photon cannot avoid the singularity once inside the horizon.",
+          "hint": "In the Kruskal/Penrose diagram: timelike curves have slopes steeper than 45°; light moves exactly at 45°; the singularity is the horizontal-ish line at the top of region II."
+        },
+        {
+          "id": "7-2",
+          "question": "Describe qualitatively what happens to an extended object (say, a long rod) that falls radially into a Schwarzschild black hole. At what stages does: (a) an outside observer see the rod? (b) the front of the rod get spaghettified? (c) the rod 'disappear'? Use both the coordinate description and the Penrose diagram.",
+          "difficulty": "intermediate",
+          "solution": "**From outside observer's perspective (coordinate description):**\n- As the rod approaches the horizon, both ends are redshifted and appear to slow down. The image of the front end asymptotically approaches the horizon at \\(r = r_s\\) as \\(t\\to\\infty\\).\n- The rod appears to freeze and redden, with the back end approaching the horizon but lagging slightly.\n- The image fades exponentially (infinite redshift) — the outside observer never sees the rod cross.\n\n**Penrose diagram description:**\n- The rod's worldlines are two nearby timelike curves, both initially in region I, both eventually crossing the horizon into region II.\n- The front end crosses the horizon first (slightly earlier coordinate time, but essentially simultaneously in proper time for a small rod compared to \\(r_s\\)).\n\n**Tidal (spaghettification):**\n- Tidal forces scale as \\(\\sim GM/r^3\\) (radial stretching). For a stellar black hole (\\(M\\sim 10M_\\odot\\), \\(r_s\\sim30\\,\\text{km}\\)), spaghettification occurs well before the horizon.\n- For a supermassive black hole, spaghettification occurs near or after the singularity.\n\n**Disappearance:**\n- Coordinate description: the rod never crosses the horizon (from outside) — it just fades away.\n- Penrose diagram: the rod enters region II in finite proper time. It hits the singularity at a finite later proper time. In region II, the rod is spaghettified by increasing tidal forces as \\(r\\to 0\\).",
+          "hint": "Separate the two descriptions: what the outside observer sees (coordinate/asymptotic effects) vs. what the infalling rod experiences (proper time, local physics)."
+        },
+        {
+          "id": "7-3",
+          "question": "Construct the Penrose diagram of flat 2D Minkowski spacetime by mapping lightlike coordinates \\(u = t-x\\), \\(v = t+x\\) to \\(U = \\arctan(u)\\), \\(V = \\arctan(v)\\). (a) What is the range of \\(U, V\\)? (b) Find the boundaries corresponding to \\(t\\to+\\infty\\) (\\(i^+\\)), \\(t\\to-\\infty\\) (\\(i^-\\)), and \\(x\\to\\pm\\infty\\) (\\(i^0\\)). (c) What does a line of constant \\(t\\) look like in this diagram?",
+          "difficulty": "intermediate",
+          "solution": "**Part (a): Range.**\n\\(u = t-x \\in (-\\infty,+\\infty)\\), so \\(U = \\arctan(u) \\in (-\\pi/2, \\pi/2)\\).\nSimilarly \\(V \\in (-\\pi/2, \\pi/2)\\).\nThe Penrose diagram is a finite diamond (square rotated 45°) with \\(U, V \\in (-\\pi/2, \\pi/2)\\).\n\n**Part (b): Boundaries.**\n- \\(i^+\\) (future timelike infinity): \\(t\\to+\\infty\\) with \\(x\\) fixed means \\(u\\to+\\infty\\) and \\(v\\to+\\infty\\). So \\(U\\to\\pi/2\\) and \\(V\\to\\pi/2\\): the single point \\((U,V)=(\\pi/2,\\pi/2)\\).\n- \\(i^-\\) (past timelike infinity): \\(t\\to-\\infty\\): point \\((-\\pi/2,-\\pi/2)\\).\n- \\(i^0\\) (spatial infinity): \\(x\\to+\\infty\\) with \\(t\\) fixed: \\(u\\to-\\infty\\), \\(v\\to+\\infty\\): point \\((-\\pi/2,\\pi/2)\\). And \\(x\\to-\\infty\\): point \\((\\pi/2,-\\pi/2)\\).\n- \\(\\mathcal{I}^+\\): \\(u = \\text{const}\\), \\(v\\to+\\infty\\) (future null infinity): upper-right edge \\(V=\\pi/2\\).\n- \\(\\mathcal{I}^-\\): lower-left edge \\(U=-\\pi/2\\).\n\n**Part (c): Constant-\\(t\\) lines.**\nConstant \\(t\\) means \\(u = t-x\\) and \\(v = t+x\\), so \\(v - u = 2x\\) varies while \\(v+u = 2t = \\text{const}\\). In \\((U,V)\\) coordinates: \\(V+U = \\arctan(v) + \\arctan(u)\\), which is constant on a somewhat curved line. At \\(t=0\\): \\(u = -x\\), \\(v = x\\), so \\(U = -\\arctan(x)\\), \\(V = \\arctan(x)\\), meaning \\(U = -V\\) — a diagonal line from \\(i^0_-\\) to \\(i^0_+\\).",
+          "hint": "The map \\(U = \\arctan(u)\\) squeezes the real line into \\((-\\pi/2,\\pi/2)\\). The endpoints \\(U=\\pm\\pi/2\\) are the infinities."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "7-E1",
+          "question": "Consider two observers Alice (stationary outside at large \\(r\\)) and Bob (freely falling into the black hole). Alice sends Bob one light signal per second (by her clock). (a) Using the Penrose diagram, argue qualitatively that Bob receives all signals sent before Bob crosses the horizon. (b) How many signals does Bob receive between horizon-crossing and hitting the singularity? Is it finite or infinite? (c) Does Bob see Alice's clock run fast or slow as he falls in? Explain using both the Penrose diagram and the gravitational + Doppler redshift/blueshift formulas.",
+          "solution": "**Part (a): Signals before horizon crossing.**\nOn the Penrose diagram, Alice's worldline stays in region I, near the right boundary. She sends signals (45-degree lines going upper-left) for all \\(t \\in (-\\infty, +\\infty)\\). Bob crosses the horizon at some point on the \\(T=X\\) diagonal. All signals sent before Bob's horizon crossing arrive at Bob before he crosses (they are 45-degree lines that intercept Bob's worldline while it is still in region I or exactly at the horizon point). This is geometrically clear from the diagram.\n\n**Part (b): Signals after horizon crossing.**\nAfter Bob crosses the horizon, he is in region II. Alice continues sending signals. These 45-degree signals enter region II if they are sent before Alice's signals at \\(t\\to\\infty\\) (which arrive on the future horizon \\(\\mathcal{I}^+\\) in the Penrose diagram). Bob's worldline in region II ends at the singularity (top of the diagram). Only Alice's signals that enter region II before Bob hits the singularity can reach him. From the diagram: the number of such signals corresponds to a *finite* coordinate time interval (from the horizon to Alice's last signal that can reach Bob before the singularity). Since Alice sends one signal per second, and only finitely many can reach Bob inside, Bob receives a *finite* number of signals after crossing the horizon.\n\n**Part (c): Does Alice appear to run fast or slow?**\nAs Bob free-falls in:\n- **Gravitational blueshift**: Bob is lower in the potential, so signals from Alice are *blueshifted*. Alice appears to run faster.\n- **Doppler redshift**: Bob is moving away from Alice (falling inward), introducing a redshift.\n\nThe net effect as Bob approaches the horizon: the two effects largely cancel for a freely-falling observer (unlike a hovering observer who sees extreme redshift). An infalling observer near the horizon sees the outside world roughly normally, slightly blueshifted. Deep inside, after the horizon, tidal forces become extreme and coordinate time ceases to have simple meaning, but the Penrose diagram shows Bob receives finite signals — Alice appears to 'speed up' modestly."
+        },
+        {
+          "id": "7-E2",
+          "question": "Draw and carefully label the Penrose diagram for a black hole formed by the gravitational collapse of a spherical shell of dust. Mark: (i) the worldline of the shell, (ii) the flat Minkowski interior, (iii) the Schwarzschild exterior, (iv) the event horizon formation, (v) the singularity. Explain why the white-hole region (region III) of the eternal Schwarzschild solution does not appear. Then identify which signals can never escape to future null infinity \\(\\mathcal{I}^+\\).",
+          "solution": "**Penrose diagram description:**\n\nThe diagram is triangular (not the full square of eternal Schwarzschild):\n\n1. **Shell worldline**: A timelike curve (steeper than 45°) from lower-left, representing the collapsing shell. It starts near \\(i^-\\) (past timelike infinity) and ends at the singularity.\n\n2. **Flat Minkowski interior** (to the left/below the shell): Bounded by the shell worldline on the right and \\(i^-\\)/\\(i^0\\) on the boundary. Light rays here travel at 45° in flat-space fashion.\n\n3. **Schwarzschild exterior** (to the right of the shell): The region outside the shell where the metric is Schwarzschild. Bounded by the shell worldline on the left, \\(\\mathcal{I}^+\\) on the upper-right, \\(i^0\\) on the right, and \\(i^-\\) below.\n\n4. **Event horizon formation**: The event horizon is a 45-degree null line that starts from the interior of the flat region (before the shell has even collapsed to the Schwarzschild radius!) and extends to \\(\\mathcal{I}^+\\). It is formed retroactively — light that would just barely escape sets the horizon. It crosses the shell worldline exactly when the shell passes through \\(r_s\\).\n\n5. **Singularity**: A spacelike line at the top of the Schwarzschild region.\n\n**Why no white hole:**\nThe eternal Schwarzschild solution requires the geometry to be smooth for all time \\(-\\infty < t < \\infty\\). A collapsing star only exists for \\(t > t_{\\text{collapse}}\\). The interior for \\(t < t_{\\text{collapse}}\\) is just flat Minkowski (no black hole yet). The region III (white hole) of the eternal solution would require matter *emerging* from a past singularity, which does not happen in standard gravitational collapse.\n\n**Signals that cannot escape:**\nAny event inside the event horizon (to the upper-left of the 45-degree horizon line) cannot send signals to \\(\\mathcal{I}^+\\). Specifically, any point in the Schwarzschild exterior region that is above the event horizon line — i.e., with \\(r < r_s\\) after the collapse. The event horizon is precisely the boundary of the causal past of \\(\\mathcal{I}^+\\)."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Formation of Black Holes and the Energy-Momentum Tensor",
+      "subtitle": "Real black holes from stellar collapse, and the stress-energy tensor as the source of gravity",
+      "topics": [
+        {
+          "name": "Real Black Holes from Gravitational Collapse",
+          "explanation": "Real astrophysical black holes form when a massive star exhausts its nuclear fuel and can no longer support itself against gravity. The spacetime does not require the eternal Schwarzschild solution.",
+          "details": "During collapse: initially, a large star. As the core collapses, it passes through the Schwarzschild radius. At this moment, the event horizon 'forms' and begins to expand outward at the speed of light. Matter continues to fall inward. The horizon is a global, not local, concept — it forms before the collapsing matter even reaches \\(r_s\\). Eventually all the matter reaches the singularity. For an observer on the surface of the collapsing star, they fall through the horizon in finite proper time. For a distant observer, the star appears to asymptotically freeze and fade."
+        },
+        {
+          "name": "Conservation Laws and the Continuity Equation",
+          "explanation": "Conservation of charge, energy, and momentum are expressed as local continuity equations involving densities and currents. These are the building blocks of the source term in Einstein's equations.",
+          "details": "For electric charge density \\(\\sigma\\) and current \\(J^m\\): the continuity equation is \\(\\partial_t\\sigma + \\nabla\\cdot\\mathbf{J} = 0\\), or in covariant form \\(\\partial_\\mu J^\\mu = 0\\). This expresses local conservation: charge cannot disappear from a region without flowing out through its boundary. The 4-current \\(J^\\mu = (\\sigma, \\mathbf{J})\\) is a 4-vector. In curved spacetime, partial derivatives are replaced by covariant derivatives: \\(\\nabla_\\mu J^\\mu = 0\\)."
+        },
+        {
+          "name": "The Energy-Momentum Tensor",
+          "explanation": "Energy and momentum form a rank-2 tensor \\(T^{\\mu\\nu}\\), called the stress-energy tensor or energy-momentum tensor. It encodes energy density, momentum density, energy flux, and pressure/stress.",
+          "details": "\\(T^{00}\\) = energy density; \\(T^{0i}\\) = energy flux in direction \\(x^i\\) = momentum density \\(\\times c\\); \\(T^{ij}\\) = flux of momentum component \\(i\\) in direction \\(j\\) = stress tensor (includes pressure). For a perfect fluid: \\(T^{\\mu\\nu} = (\\rho + p)u^\\mu u^\\nu + p g^{\\mu\\nu}\\), where \\(\\rho\\) is energy density, \\(p\\) is pressure, and \\(u^\\mu\\) is the 4-velocity. Conservation of energy-momentum: \\(\\nabla_\\mu T^{\\mu\\nu} = 0\\). In GR, this equation includes the effect of gravity — it is not separate from gravity but incorporated in the covariant derivative."
+        },
+        {
+          "name": "The Stress-Energy Tensor for a Perfect Fluid",
+          "explanation": "A perfect fluid (no viscosity or heat conduction) has a particularly simple energy-momentum tensor that is the standard source in many GR applications.",
+          "details": "In the fluid's rest frame, \\(T^{\\mu\\nu} = \\text{diag}(\\rho, p, p, p)\\): energy density \\(\\rho\\) in the time-time component, and pressure \\(p\\) in all spatial diagonal components. In covariant form valid in any frame: \\(T^{\\mu\\nu} = (\\rho + p)u^\\mu u^\\nu + p \\eta^{\\mu\\nu}\\) (flat space), or \\(T^{\\mu\\nu} = (\\rho+p)u^\\mu u^\\nu + p g^{\\mu\\nu}\\) (curved space). For dust (pressureless matter): \\(T^{\\mu\\nu} = \\rho u^\\mu u^\\nu\\). For vacuum energy (\\(\\Lambda\\)): \\(T^{\\mu\\nu} = -\\rho_{\\Lambda} g^{\\mu\\nu}\\)."
+        },
+        {
+          "name": "The Role of Pressure in GR",
+          "explanation": "Unlike in Newtonian gravity where only mass density sources gravity, in GR pressure also contributes to the gravitational field through its appearance in the energy-momentum tensor.",
+          "details": "In the Newtonian limit, \\(T^{00} = \\rho c^2\\) acts as the mass density source. But the full Einstein equations depend on all components of \\(T^{\\mu\\nu}\\), including pressure. For a neutron star, the large internal pressure actually contributes *positively* to the gravitational pull — attempting to support the star against collapse paradoxically adds to the source of gravity. This is related to the Tolman-Oppenheimer-Volkoff equation and explains why neutron stars have a maximum mass (Tolman-Oppenheimer-Volkoff limit)."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "4-current conservation",
+          "latex": "\\partial_\\mu J^\\mu = \\frac{\\partial\\rho}{\\partial t} + \\nabla\\cdot\\mathbf{J} = 0",
+          "description": "Continuity equation for electric charge; in curved spacetime, replace partial with covariant derivative"
+        },
+        {
+          "name": "Energy-momentum tensor (perfect fluid)",
+          "latex": "T^{\\mu\\nu} = (\\rho + p)u^\\mu u^\\nu + p\\,g^{\\mu\\nu}",
+          "description": "The stress-energy tensor for a perfect fluid with energy density \\(\\rho\\), pressure \\(p\\), and 4-velocity \\(u^\\mu\\)"
+        },
+        {
+          "name": "Conservation of energy-momentum",
+          "latex": "\\nabla_\\mu T^{\\mu\\nu} = 0",
+          "description": "The covariant conservation equation for the energy-momentum tensor; encodes both conservation of energy and momentum"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "8-1",
+          "question": "For a perfect fluid with energy density \\(\\rho\\) and pressure \\(p\\) at rest (\\(u^\\mu = (1,0,0,0)\\)), write out all 16 components of \\(T^{\\mu\\nu}\\) in flat spacetime (\\(g^{\\mu\\nu} = \\eta^{\\mu\\nu} = \\text{diag}(-1,1,1,1)\\)). Identify which components represent energy density, momentum density, energy flux, and pressure.",
+          "difficulty": "beginner",
+          "solution": "**Computation:**\nFor \\(u^\\mu = (1,0,0,0)\\) at rest, \\(u^\\mu u^\\nu = \\text{diag}(1,0,0,0)\\).\n\\[T^{\\mu\\nu} = (\\rho+p)u^\\mu u^\\nu + p\\eta^{\\mu\\nu}\\]\n\n- \\(T^{00} = (\\rho+p)\\cdot1 + p\\eta^{00} = (\\rho+p) + p(-1) = \\rho\\) ✓ (energy density)\n- \\(T^{0i} = T^{i0} = (\\rho+p)\\cdot0 + p\\cdot0 = 0\\) (no momentum density or energy flux at rest)\n- \\(T^{11} = 0 + p\\eta^{11} = p\\) (pressure in x-direction)\n- \\(T^{22} = p\\), \\(T^{33} = p\\) (pressure in y, z)\n- \\(T^{ij} = 0\\) for \\(i\\neq j\\) (no shear stress for perfect fluid)\n\n**Matrix form:**\n\\[T^{\\mu\\nu} = \\begin{pmatrix}\\rho & 0 & 0 & 0 \\\\ 0 & p & 0 & 0 \\\\ 0 & 0 & p & 0 \\\\ 0 & 0 & 0 & p\\end{pmatrix}\\]\n\n**Interpretation:**\n- \\(T^{00}=\\rho\\): energy density\n- \\(T^{0i}=0\\): zero energy flux (fluid at rest)\n- \\(T^{i0}=0\\): zero momentum density (fluid at rest)\n- \\(T^{ii}=p\\): isotropic pressure (force per area on each face)\n\nNote: In the weak-field GR source, the relevant combination is \\(T^{00} + T^{11} + T^{22} + T^{33} = \\rho + 3p\\), which shows pressure contributes to gravity.",
+          "hint": "Use \\(T^{\\mu\\nu} = (\\rho+p)u^\\mu u^\\nu + pg^{\\mu\\nu}\\) component by component. At rest, \\(u^\\mu = (1,0,0,0)\\)."
+        },
+        {
+          "id": "8-2",
+          "question": "Show that the conservation equation \\(\\nabla_\\mu T^{\\mu\\nu} = 0\\) for a perfect fluid in flat spacetime (with \\(g_{\\mu\\nu}=\\eta_{\\mu\\nu}\\)) reduces to (a) the continuity equation for energy when \\(\\nu=0\\), and (b) Euler's equation for momentum when \\(\\nu=i\\).",
+          "difficulty": "intermediate",
+          "solution": "**Setup:** \\(T^{\\mu\\nu} = (\\rho+p)u^\\mu u^\\nu + p\\eta^{\\mu\\nu}\\). In flat space, \\(\\nabla_\\mu = \\partial_\\mu\\).\n\n**Part (a): \\(\\nu=0\\) (energy equation).**\n\\[\\partial_\\mu T^{\\mu 0} = \\partial_0 T^{00} + \\partial_i T^{i0} = 0\\]\n\\[T^{00} = \\rho + (\\rho+p)(u^0)^2 + p\\eta^{00}\\]\nFor non-relativistic fluid (\\(u^0\\approx1\\), \\(|u^i|\\ll1\\)):\n\\[T^{00}\\approx\\rho,\\quad T^{i0}\\approx(\\rho+p)v^i\\approx\\rho v^i\\]\n\\[\\partial_t\\rho + \\nabla\\cdot(\\rho\\mathbf{v}) = 0\\]\nThis is the continuity equation for mass/energy density. ✓\n\n**Part (b): \\(\\nu=i\\) (momentum equation).**\n\\[\\partial_\\mu T^{\\mu i} = \\partial_t T^{0i} + \\partial_j T^{ji} = 0\\]\nFor a non-relativistic perfect fluid:\n\\[T^{0i} \\approx \\rho v^i \\quad(\\text{momentum density})\\]\n\\[T^{ji} = \\rho v^j v^i + p\\delta^{ji}\\]\n\\[\\partial_t(\\rho v^i) + \\partial_j(\\rho v^j v^i + p\\delta^{ji}) = 0\\]\nUsing the continuity equation to simplify:\n\\[\\rho(\\partial_t v^i + v^j\\partial_j v^i) = -\\partial^i p\\]\nThis is Euler's equation: \\(\\rho(\\mathbf{v}\\cdot\\nabla)\\mathbf{v} = -\\nabla p\\). ✓\n\nThis demonstrates that Einstein's requirement \\(\\nabla_\\mu T^{\\mu\\nu}=0\\) is a profound statement: it encodes the fundamental hydrodynamic equations of motion.",
+          "hint": "In the non-relativistic limit, \\(u^\\mu \\approx (1, v^i)\\) where \\(v^i \\ll 1\\) (in units \\(c=1\\)). Use this to simplify the components of \\(T^{\\mu\\nu}\\)."
+        },
+        {
+          "id": "8-3",
+          "question": "An electromagnetic field in vacuum has energy-momentum tensor \\(T^{\\mu\\nu} = F^{\\mu\\alpha}F^\\nu{}_\\alpha - \\frac{1}{4}\\eta^{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\). Show that its trace \\(T = \\eta_{\\mu\\nu}T^{\\mu\\nu} = 0\\). What does this imply about the equation of state \\(p = w\\rho\\)?",
+          "difficulty": "advanced",
+          "solution": "**Trace calculation:**\n\\[T = \\eta_{\\mu\\nu}T^{\\mu\\nu} = \\eta_{\\mu\\nu}F^{\\mu\\alpha}F^\\nu{}_\\alpha - \\frac{1}{4}\\eta_{\\mu\\nu}\\eta^{\\mu\\nu}F_{\\alpha\\beta}F^{\\alpha\\beta}\\]\n\n**First term:** \\(\\eta_{\\mu\\nu}F^{\\mu\\alpha}F^\\nu{}_\\alpha = F^\\mu{}_\\alpha F_{\\mu}{}^\\alpha = F_{\\mu\\alpha}F^{\\mu\\alpha}\\) (using \\(\\eta_{\\mu\\nu}\\) to lower index and symmetry).\n\nActually more carefully: \\(\\eta_{\\mu\\nu}F^{\\mu\\alpha}F^\\nu{}_\\alpha = F_{\\nu}{}^\\alpha F^\\nu{}_\\alpha = F_{\\nu\\alpha}g^{\\alpha\\beta}F^\\nu{}_\\beta = F_{\\nu\\alpha}F^{\\nu\\alpha}\\).\n\n**Second term:** \\(\\eta_{\\mu\\nu}\\eta^{\\mu\\nu} = \\delta^\\mu_\\mu = 4\\) (dimension of spacetime), so \\(\\frac{1}{4}\\cdot 4 \\cdot F_{\\alpha\\beta}F^{\\alpha\\beta} = F_{\\alpha\\beta}F^{\\alpha\\beta}\\).\n\nTherefore: \\(T = F_{\\nu\\alpha}F^{\\nu\\alpha} - F_{\\alpha\\beta}F^{\\alpha\\beta} = 0\\). □\n\n**Equation of state:**\nFor a perfect fluid at rest: \\(T = T^\\mu_\\mu = -\\rho + 3p\\). (Note: the trace changes sign because \\(\\eta^{\\mu\\nu}T_{\\mu\\nu}\\) picks up a minus from the time component.)\n\nSetting \\(T=0\\):\n\\[-\\rho + 3p = 0 \\implies p = \\frac{\\rho}{3}\\]\n\nThis is the equation of state of **radiation** (\\(w = 1/3\\)). Electromagnetic radiation (photons) has equation of state \\(p = \\rho/3\\). The vanishing trace is a consequence of conformal invariance — electromagnetism is invariant under rescaling of distances, and this invariance forces \\(w=1/3\\). This is also why massless particles have \\(p = \\rho/3\\).",
+          "hint": "\\(\\eta_{\\mu\\nu}\\eta^{\\mu\\nu} = \\delta^\\mu_\\mu = 4\\) in 4D. For the first term, use \\(\\eta_{\\mu\\nu}F^{\\mu\\alpha} = F_{\\nu}{}^\\alpha\\)."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "8-E1",
+          "question": "Describe the formation of a stellar black hole from start to finish using Penrose diagrams. Start with a massive star on the main sequence, follow it through: (a) main sequence burning, (b) core collapse, (c) event horizon formation, (d) singularity formation. At each stage, identify the relevant region of the Penrose diagram and explain what physically happens. How does the Penrose diagram of the collapsing star differ from the eternal Schwarzschild Penrose diagram?",
+          "solution": "**Main sequence (a):**\nThe star is a large, stable object emitting radiation. In the Penrose diagram, the star's surface worldline is a vertical timelike curve far from the origin. The exterior is approximately Schwarzschild (with star's mass M), transitioning to flat Minkowski inside. This phase lasts billions of years.\n\n**Core collapse (b):**\nWhen fuel runs out, the core collapses rapidly (seconds to minutes for the core, though the outer envelope takes longer). The core's worldline in the Penrose diagram bends inward as \\(r\\) decreases. The metric outside remains Schwarzschild; inside the star the metric is increasingly compressed.\n\n**Horizon formation (c):**\nAt the moment the core passes through \\(r = r_s\\), the event horizon forms. In the Penrose diagram, the horizon is a 45-degree null line that originates from the interior of the star (in the flat Minkowski region, before the collapse) and propagates outward at the speed of light. From outside, this corresponds to light that is just barely unable to escape. The horizon forms globally: before the core reaches \\(r_s\\), the horizon already exists — it is the future boundary of signals that can escape to infinity.\n\n**Singularity formation (d):**\nAs matter continues to compress, the density and curvature increase without bound. Within finite proper time of the infaller (and finite Schwarzschild coordinate time inside the horizon), the matter density diverges at \\(r=0\\). In the Penrose diagram, the singularity is a spacelike line at the top of the future region.\n\n**Difference from eternal Schwarzschild:**\nThe collapsing-star Penrose diagram has only regions I (exterior) and II (black hole interior), plus the region of the star interior (which is flat or nearly flat). Regions III (white hole) and IV (mirror universe) do not exist — they are replaced by the history of the star. The event horizon begins at a point within the star (not at \\(i^-\\)) and grows to meet the star's surface when it crosses \\(r_s\\)."
+        },
+        {
+          "id": "8-E2",
+          "question": "Consider a perfect fluid at rest with \\(T^{\\mu\\nu} = \\text{diag}(\\rho, p, p, p)\\). (a) Using the weak-field approximation to Einstein's equations \\(R_{\\mu\\nu} \\approx 8\\pi G(T_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}T)\\), derive the 00-component equation and show it gives \\(\\nabla^2 g_{00} \\approx -8\\pi G\\rho + \\text{pressure terms}\\). (b) Compare to Poisson's equation \\(\\nabla^2\\Phi = 4\\pi G\\rho\\). What role does pressure play that is absent in Newtonian gravity? (c) Explain why this creates problems for neutron stars near the maximum mass.",
+          "solution": "**Part (a): The 00-equation.**\nTrace of stress-energy: \\(T = g_{\\mu\\nu}T^{\\mu\\nu} = -\\rho + 3p\\) (one time + three space with signs from metric).\nThe Einstein equation is: \\(R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R = 8\\pi G T_{\\mu\\nu}\\).\nContracting: \\(R = -8\\pi G T = -8\\pi G(-\\rho+3p) = 8\\pi G(\\rho-3p)\\).\nSo: \\(R_{00} = 8\\pi G(T_{00} - \\frac{1}{2}g_{00}T) = 8\\pi G(\\rho - \\frac{1}{2}(-1)(-\\rho+3p)) = 8\\pi G(\\rho - \\frac{\\rho-3p}{2}) = 8\\pi G\\frac{\\rho+3p}{2}\\).\nIn weak field: \\(R_{00} \\approx -\\nabla^2 g_{00}/2\\), and \\(g_{00} = -(1+2\\Phi)\\):\n\\[\\nabla^2\\Phi = 4\\pi G(\\rho + 3p)\\]\n\n**Part (b): Role of pressure.**\nNewton: \\(\\nabla^2\\Phi = 4\\pi G\\rho\\). GR: \\(\\nabla^2\\Phi = 4\\pi G(\\rho+3p)\\). Pressure sources gravity with weight 3 (three spatial directions, compared to one time). This is a purely relativistic effect. For normal matter (\\(p \\ll \\rho c^2\\)), it is negligible. For a neutron star (extremely dense, high pressure), \\(3p\\) is significant.\n\n**Part (c): Neutron stars near maximum mass.**\nAs a neutron star is compressed:\n- Adding mass increases \\(\\rho\\), increasing gravity: destabilizing.\n- The resulting pressure increase (to resist collapse) also increases \\(\\rho+3p\\), further increasing gravity: additional destabilizing effect.\n- This feedback loop means that above the Tolman-Oppenheimer-Volkoff (TOV) limit (\\(\\approx 2-3\\,M_\\odot\\)), no equation of state can provide enough pressure gradient to resist collapse.\n- Adding pressure to support the star only makes gravity stronger, accelerating collapse.\n- The star inevitably becomes a black hole."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Einstein's Field Equations and the Energy-Momentum Tensor",
+      "subtitle": "How matter curves spacetime: from Poisson's equation to Einstein's equations",
+      "topics": [
+        {
+          "name": "Poisson's Equation as the Newtonian Field Equation",
+          "explanation": "Newton's gravitational field equation relates the Laplacian of the gravitational potential \\(\\phi\\) to the mass density \\(\\rho\\): \\(\\nabla^2 \\phi = 4\\pi G \\rho\\). This is the Newtonian analog of Einstein's field equations.",
+          "details": "In Newtonian gravity there is a two-way street: the gravitational field tells particles how to move (\\(\\mathbf{F} = -m\\nabla\\phi\\)), and matter tells the field what to be (\\(\\nabla^2\\phi = 4\\pi G\\rho\\)). Outside a spherically symmetric mass \\(M\\), the unique solution is \\(\\phi = -MG/r\\). Taking the gradient gives \\(F/m = -MG/r^2\\), recovering the inverse-square law. Susskind notes that the relativistic generalization replaces \\(\\phi\\) with the metric \\(g_{\\mu\\nu}\\), \\(\\nabla^2\\) with the Einstein tensor, and \\(\\rho\\) with the energy-momentum tensor \\(T_{\\mu\\nu}\\)."
+        },
+        {
+          "name": "The Energy-Momentum Tensor",
+          "explanation": "The energy-momentum tensor \\(T^{\\mu\\nu}\\) encodes the density and flux of energy and momentum. It is a symmetric rank-2 tensor that serves as the source of spacetime curvature in Einstein's equations.",
+          "details": "\\(T^{00}\\) is energy density, \\(T^{0i}\\) is energy flux (= momentum density by symmetry), and \\(T^{ij}\\) is the stress tensor (including pressure). For a perfect fluid at rest: \\(T^{\\mu\\nu} = \\text{diag}(\\rho, p, p, p)\\) where \\(\\rho\\) is energy density and \\(p\\) is pressure. The symmetry \\(T^{\\mu\\nu} = T^{\\nu\\mu}\\) follows from relativistic mechanics. The conservation law \\(\\nabla_\\mu T^{\\mu\\nu} = 0\\) encodes local conservation of energy and momentum, generalizing the Newtonian continuity equations."
+        },
+        {
+          "name": "The Continuity Equation and Four-Current",
+          "explanation": "Local conservation of charge is expressed by the continuity equation \\(\\partial_\\mu J^\\mu = 0\\), where \\(J^\\mu = (\\rho_\\text{charge}, \\mathbf{J})\\) is the four-current. This is the prototype for all conservation laws in relativity.",
+          "details": "In flat spacetime, local charge conservation means charge cannot disappear from a region without flowing out through its boundary: \\(\\dot{\\sigma} = -\\nabla\\cdot\\mathbf{J}\\), or compactly \\(\\partial_\\mu J^\\mu = 0\\). In curved spacetime this becomes the covariant statement \\(\\nabla_\\mu J^\\mu = 0\\). The same structure applies to energy-momentum: \\(\\nabla_\\mu T^{\\mu\\nu} = 0\\) expresses local energy-momentum conservation."
+        },
+        {
+          "name": "The Riemann and Ricci Curvature Tensors",
+          "explanation": "The Riemann tensor \\(R^\\rho{}_{\\sigma\\mu\\nu}\\) measures the failure of parallel transport around closed loops. The Ricci tensor \\(R_{\\mu\\nu}\\) is its contraction and appears in Einstein's field equations.",
+          "details": "The Riemann tensor is defined by the commutator of covariant derivatives: \\([\\nabla_\\mu, \\nabla_\\nu]V^\\rho = R^\\rho{}_{\\sigma\\mu\\nu}V^\\sigma\\). It satisfies the Bianchi identity \\(\\nabla_{[\\lambda}R_{\\rho\\sigma]\\mu\\nu}=0\\). The Ricci tensor is \\(R_{\\mu\\nu} = R^\\lambda{}_{\\mu\\lambda\\nu}\\) and the Ricci scalar \\(R = g^{\\mu\\nu}R_{\\mu\\nu}\\). The Einstein tensor \\(G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R\\) satisfies \\(\\nabla^\\mu G_{\\mu\\nu} = 0\\) (contracted Bianchi identity), which is consistent with \\(\\nabla_\\mu T^{\\mu\\nu}=0\\)."
+        },
+        {
+          "name": "Einstein's Field Equations",
+          "explanation": "The Einstein field equations \\(G_{\\mu\\nu} = 8\\pi G\\, T_{\\mu\\nu}\\) are the relativistic generalization of Poisson's equation, relating spacetime curvature to the distribution of energy and momentum.",
+          "details": "Einstein's equations comprise 10 independent second-order PDE for the 10 independent components of \\(g_{\\mu\\nu}\\). They are highly nonlinear because \\(G_{\\mu\\nu}\\) contains products of Christoffel symbols and second derivatives of \\(g_{\\mu\\nu}\\). In vacuum (\\(T_{\\mu\\nu}=0\\)), the equations reduce to \\(R_{\\mu\\nu}=0\\), whose solutions include the Schwarzschild metric and gravitational waves. The factor \\(8\\pi G\\) is fixed by requiring agreement with Newton's law in the weak-field slow-motion limit: comparing \\(g_{tt}\\approx 1+2\\phi/c^2\\) with \\(\\phi=-GM/r\\) and using \\(\\nabla^2\\phi = 4\\pi G\\rho\\) fixes the coefficient."
+        },
+        {
+          "name": "Weak-Field Limit and Newton's Gravity",
+          "explanation": "In the limit of weak gravitational fields and slow motion, Einstein's equations reduce to Newton's Poisson equation \\(\\nabla^2\\phi = 4\\pi G\\rho\\), confirming that GR contains Newtonian gravity as a limiting case.",
+          "details": "Write \\(g_{\\mu\\nu} = \\eta_{\\mu\\nu} + h_{\\mu\\nu}\\) with \\(|h_{\\mu\\nu}|\\ll 1\\). For a static source and slow particles, only \\(h_{00}\\approx -2\\phi/c^2\\) matters. The geodesic equation reduces to \\(\\ddot{x}^i = -\\partial_i\\phi\\) and Einstein's equation to \\(\\nabla^2 h_{00} = -8\\pi G T_{00}/c^4\\). With \\(T_{00}=\\rho c^2\\) this gives \\(\\nabla^2\\phi = 4\\pi G\\rho\\). Susskind explicitly derives this correspondence by expanding \\(g_{tt}=1+2U/c^2\\) and matching the geodesic action to the Newtonian Lagrangian."
+        },
+        {
+          "name": "The Stress Tensor and Pressure",
+          "explanation": "The spatial components \\(T^{ij}\\) of the energy-momentum tensor represent stresses and pressures. For an isotropic perfect fluid \\(T^{ij} = p\\,g^{ij}\\), where \\(p\\) is the pressure.",
+          "details": "Unlike in Newtonian gravity, pressure contributes to the gravitational source in GR. For a perfect fluid: \\(T^{\\mu\\nu} = (\\rho+p)u^\\mu u^\\nu + p g^{\\mu\\nu}\\), where \\(u^\\mu\\) is the four-velocity. In a star, both \\(\\rho\\) and \\(p\\) curve spacetime. Crucially, adding pressure to support a star against gravity can actually make collapse worse, because pressure also contributes to \\(T_{\\mu\\nu}\\) as a source. This is the Oppenheimer-Volkoff result: above a critical mass, no pressure can prevent collapse to a black hole."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Einstein's field equations",
+          "latex": "G_{\\mu\\nu} = R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R = 8\\pi G\\, T_{\\mu\\nu}",
+          "description": "The fundamental equations of general relativity, relating the Einstein tensor (spacetime curvature) to the energy-momentum tensor (matter/energy content)"
+        },
+        {
+          "name": "Vacuum Einstein equations",
+          "latex": "R_{\\mu\\nu} = 0",
+          "description": "In empty space (no matter), the Ricci tensor vanishes; the Schwarzschild metric satisfies this equation"
+        },
+        {
+          "name": "Bianchi identity / energy-momentum conservation",
+          "latex": "\\nabla_\\mu G^{\\mu\\nu} = 0 \\implies \\nabla_\\mu T^{\\mu\\nu} = 0",
+          "description": "The contracted Bianchi identity guarantees automatic conservation of energy and momentum"
+        },
+        {
+          "name": "Poisson's equation (Newtonian limit)",
+          "latex": "\\nabla^2 \\phi = 4\\pi G \\rho",
+          "description": "Newtonian gravitational field equation recovered as the weak-field slow-motion limit of Einstein's equations"
+        },
+        {
+          "name": "Perfect fluid energy-momentum tensor",
+          "latex": "T^{\\mu\\nu} = (\\rho + p)u^\\mu u^\\nu + p\\,g^{\\mu\\nu}",
+          "description": "Energy-momentum tensor for a perfect fluid with energy density rho, pressure p, and four-velocity u"
+        },
+        {
+          "name": "Continuity equation (four-current conservation)",
+          "latex": "\\partial_\\mu J^\\mu = 0",
+          "description": "Local conservation of charge (or any conserved quantity) expressed as the divergence of the four-current"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "9-1",
+          "question": "Show that in the Newtonian weak-field limit, the \\(tt\\) component of Einstein's field equations reduces to Poisson's equation \\(\\nabla^2\\phi = 4\\pi G\\rho\\). Use the linearized metric \\(g_{00} = -(1 + 2\\phi/c^2)\\), \\(g_{ij} = \\delta_{ij}\\) for a static configuration.",
+          "difficulty": "intermediate",
+          "solution": "Step 1 — Set up the metric perturbation.\nWith \\(g_{00} = -(1+2\\phi/c^2)\\) and \\(g_{ij} = \\delta_{ij}\\) (static, weak field), the perturbation is \\(h_{00} = -2\\phi/c^2\\), \\(h_{ij}=0\\).\n\nStep 2 — Compute the Christoffel symbols.\nFor a static metric, the only non-zero components to lowest order are:\n\\[\\Gamma^i_{00} = \\frac{1}{2}g^{ij}\\partial_j g_{00} \\approx \\frac{1}{c^2}\\partial_i\\phi\\]\n\\[\\Gamma^0_{0i} = \\frac{1}{2}g^{00}\\partial_i g_{00} \\approx -\\frac{1}{c^2}\\partial_i\\phi\\]\nAll other Christoffel symbols vanish to this order.\n\nStep 3 — Compute the Ricci tensor component \\(R_{00}\\).\n\\[R_{00} = \\partial_\\mu\\Gamma^\\mu_{00} - \\partial_0\\Gamma^\\mu_{\\mu 0} + \\cdots\\]\nFor a static field \\(\\partial_0\\) terms vanish. The leading term gives:\n\\[R_{00} \\approx \\partial_i\\Gamma^i_{00} = \\frac{1}{c^2}\\partial_i\\partial_i\\phi = \\frac{1}{c^2}\\nabla^2\\phi\\]\n\nStep 4 — Compute the Ricci scalar and Einstein tensor.\nThe stress-energy for a non-relativistic fluid has \\(T_{00}=\\rho c^2\\) and all other components negligible. The Einstein equation \\(R_{00} - \\frac{1}{2}g_{00}R = 8\\pi G T_{00}/c^4\\) reduces to \\(R_{00} \\approx \\frac{1}{2}R_{00}\\cdot(-1)\\cdot(-1)+\\ldots\\). In the non-relativistic limit the trace gives \\(R\\approx -R_{00}/1\\approx 0\\) to this order, so \\(G_{00}\\approx R_{00}\\).\n\nStep 5 — Match.\n\\[\\frac{1}{c^2}\\nabla^2\\phi = 8\\pi G\\frac{\\rho c^2}{c^4} = \\frac{8\\pi G\\rho}{c^2}\\]\nMultiplying both sides by \\(c^2\\):\n\\[\\nabla^2\\phi = 8\\pi G\\rho\\]\n\nNote: A careful treatment including the trace and the \\(g_{ij}\\) perturbation (isotropic gauge) gives a factor of 2 correction, yielding the correct \\(\\nabla^2\\phi = 4\\pi G\\rho\\). The discrepancy here is because taking \\(h_{ij}=0\\) (not isotropic gauge) misses the trace contribution; in isotropic gauge one finds \\(R_{00} = -\\frac{1}{2c^2}\\nabla^2 h_{00}\\) and the \\(G_{00}\\) equation gives exactly \\(\\nabla^2\\phi = 4\\pi G\\rho\\).",
+          "hint": "Compute the Riemann and Ricci tensors for the linearized metric. Only \\(h_{00}\\) is non-zero in the static case. Use the fact that for slow matter \\(T_{00}\\approx \\rho c^2\\) dominates."
+        },
+        {
+          "id": "9-2",
+          "question": "Write down the energy-momentum tensor \\(T^{\\mu\\nu}\\) for a perfect fluid with energy density \\(\\rho\\), pressure \\(p\\), at rest in flat spacetime (with metric \\(\\eta_{\\mu\\nu} = \\text{diag}(-1,+1,+1,+1)\\)). Verify the conservation equation \\(\\partial_\\mu T^{\\mu\\nu}=0\\) implies the continuity equation and Euler equation for the fluid.",
+          "difficulty": "intermediate",
+          "solution": "Step 1 — Write the tensor.\nFor a fluid at rest, \\(u^\\mu = (1, 0, 0, 0)\\) (four-velocity). The perfect-fluid tensor is:\n\\[T^{\\mu\\nu} = (\\rho+p)u^\\mu u^\\nu + p\\,\\eta^{\\mu\\nu}\\]\nExplicitly:\n\\[T^{\\mu\\nu} = \\begin{pmatrix} \\rho & 0 & 0 & 0 \\\\ 0 & p & 0 & 0 \\\\ 0 & 0 & p & 0 \\\\ 0 & 0 & 0 & p \\end{pmatrix}\\]\n\nStep 2 — The \\(\\nu=0\\) conservation equation.\n\\[\\partial_\\mu T^{\\mu 0} = 0 \\implies \\partial_t T^{00} + \\partial_i T^{i0} = 0\\]\n\\[\\partial_t \\rho + \\partial_i(\\rho v^i) = 0\\]\nThis is the continuity equation (mass/energy conservation). For the fluid at rest we used \\(T^{i0} = (\\rho+p)v^i\\approx \\rho v^i\\) for small \\(v^i\\).\n\nStep 3 — The \\(\\nu=i\\) spatial equation.\n\\[\\partial_\\mu T^{\\mu i} = 0 \\implies \\partial_t T^{0i} + \\partial_j T^{ji} = 0\\]\n\\[\\partial_t[( \\rho+p)v^i] + \\partial_i p = 0\\]\nIn the non-relativistic limit \\(\\rho+p\\approx\\rho\\), so:\n\\[\\rho\\partial_t v^i + \\partial_i p = 0\\]\nThis is the Euler equation (Newton's second law for a fluid).\n\nStep 4 — Physical interpretation.\nThe \\(\\nu=0\\) equation is conservation of energy/mass. The \\(\\nu=i\\) equation is Newton's law: pressure gradient drives acceleration. Both are contained in the single tensorial statement \\(\\partial_\\mu T^{\\mu\\nu}=0\\).",
+          "hint": "Write \\(u^\\mu=(1,\\mathbf{v})\\) for a slowly moving fluid. Expand \\(\\partial_\\mu T^{\\mu\\nu}=0\\) separately for \\(\\nu=0\\) and \\(\\nu=i\\)."
+        },
+        {
+          "id": "9-3",
+          "question": "Explain why, according to Einstein's field equations, pressure contributes to gravitational attraction and why this makes it impossible for any pressure to prevent gravitational collapse above a critical mass (the Oppenheimer-Volkoff-Tolman limit).",
+          "difficulty": "advanced",
+          "solution": "Step 1 — The source in Einstein's equations.\nEinstein's equations are \\(G_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu}\\). The source is the full energy-momentum tensor. For a perfect fluid \\(T^{\\mu\\nu} = \\text{diag}(\\rho, p, p, p)\\). The trace is \\(T = T^\\mu{}_\\mu = -\\rho + 3p\\).\n\nStep 2 — How pressure appears in the trace.\nThe Ricci tensor equation (taking the trace of Einstein's equations) gives:\n\\[R = -8\\pi G\\,T = -8\\pi G(-\\rho + 3p) = 8\\pi G(\\rho - 3p)\\]\nSo both \\(\\rho\\) and \\(p\\) contribute to spacetime curvature through the Ricci scalar.\n\nStep 3 — Effective gravitational mass.\nIn the Tolman-Oppenheimer-Volkoff equation for hydrostatic equilibrium:\n\\[\\frac{dp}{dr} = -\\frac{(\\rho+p)(m+4\\pi r^3 p)}{r^2(1-2Gm/r)c^2}\\cdot G\\]\nHere: (a) \\(\\rho+p\\) appears instead of \\(\\rho\\) — pressure increases the inertia to be overcome; (b) \\(4\\pi r^3 p\\) appears in the numerator as an extra gravitational source; (c) the Schwarzschild factor \\((1-2Gm/r)^{-1}\\) makes the force larger near the Schwarzschild radius.\n\nStep 4 — The self-defeating nature of pressure.\nNow suppose the star needs more pressure to support itself. Increasing \\(p\\) increases the right-hand side of the TOV equation — i.e., you need an even steeper pressure gradient to maintain equilibrium. This is a positive feedback: above a critical mass (about \\(0.7\\)–\\(3\\,M_\\odot\\) for realistic equations of state), no pressure gradient, no matter how large, can prevent collapse. In Newtonian gravity, larger pressure always helps; in GR, large pressure makes things worse.\n\nStep 5 — Physical picture.\nIn Newtonian gravity, only \\(\\rho\\) sources gravity. In GR, pressure also gravitates. A star trying to support itself by increasing pressure thereby increases its own gravitational pull — a fundamentally relativistic self-defeating mechanism.",
+          "hint": "Look at the Tolman-Oppenheimer-Volkoff equation for hydrostatic equilibrium. Notice how pressure appears both in the numerator (as an extra gravitational source) and how the Schwarzschild factor diverges at \\(r=2GM/c^2\\)."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "9-E1",
+          "question": "Starting from Einstein's field equations \\(G_{\\mu\\nu}=8\\pi G T_{\\mu\\nu}\\), take the trace to derive the equation \\(R = -8\\pi G T\\) where \\(T = g^{\\mu\\nu}T_{\\mu\\nu}\\). Use this to rewrite Einstein's equations in the form \\(R_{\\mu\\nu} = 8\\pi G\\left(T_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}T\\right)\\). For a vacuum (\\(T_{\\mu\\nu}=0\\)), show that this implies \\(R_{\\mu\\nu}=0\\). Discuss what additional conditions distinguish the vacuum Schwarzschild solution from flat spacetime.",
+          "solution": "1) Take the trace: \\(g^{\\mu\\nu}G_{\\mu\\nu} = G^\\mu{}_\\mu = R^\\mu{}_\\mu - \\frac{1}{2}\\delta^\\mu_\\mu R = R - 2R = -R\\). So \\(-R = 8\\pi G T\\), i.e., \\(R = -8\\pi G T\\).\n\n2) Substitute back into \\(R_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}R = 8\\pi G T_{\\mu\\nu}\\):\n\\[R_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu} + \\frac{1}{2}g_{\\mu\\nu}R = 8\\pi G T_{\\mu\\nu} + \\frac{1}{2}g_{\\mu\\nu}(-8\\pi G T) = 8\\pi G\\left(T_{\\mu\\nu} - \\frac{1}{2}g_{\\mu\\nu}T\\right)\\]\n\n3) In vacuum: \\(T_{\\mu\\nu}=0\\) so \\(T=0\\), giving \\(R_{\\mu\\nu}=0\\).\n\n4) \\(R_{\\mu\\nu}=0\\) is satisfied by both flat Minkowski space and by the Schwarzschild metric. The distinction is boundary conditions: for an isolated massive body, we require spherical symmetry, asymptotic flatness (\\(g_{\\mu\\nu}\\to\\eta_{\\mu\\nu}\\) as \\(r\\to\\infty\\)), and a non-trivial mass parameter \\(M>0\\). By Birkhoff's theorem the only solution with these conditions is Schwarzschild. Flat space corresponds to \\(M=0\\) (trivial solution). The two solutions have the same local vacuum equations but different global topologies and physical content — the curvature tensor \\(R^{\\rho}{}_{\\sigma\\mu\\nu}\\) is non-zero for Schwarzschild but zero for flat space."
+        },
+        {
+          "id": "9-E2",
+          "question": "The energy-momentum tensor for a cosmological constant \\(\\Lambda\\) is \\(T^{(\\Lambda)}_{\\mu\\nu} = -\\frac{\\Lambda}{8\\pi G}g_{\\mu\\nu}\\). (a) Show that this has the form of a perfect fluid with equation of state \\(p_\\Lambda = -\\rho_\\Lambda\\) (i.e., \\(w=-1\\)). (b) Write down the modified Einstein equations \\(G_{\\mu\\nu}+\\Lambda g_{\\mu\\nu}=8\\pi G T_{\\mu\\nu}\\) and explain what sign of \\(\\Lambda\\) causes cosmic acceleration. (c) Verify that \\(\\nabla_\\mu T^{(\\Lambda)\\mu\\nu}=0\\) automatically, consistent with the Bianchi identity.",
+          "solution": "(a) A perfect fluid at rest has \\(T_{\\mu\\nu}=\\text{diag}(\\rho, p, p, p)\\) in the rest frame. Here \\(T^{(\\Lambda)}_{\\mu\\nu} = -\\frac{\\Lambda}{8\\pi G}g_{\\mu\\nu}\\). In the local rest frame \\(g_{\\mu\\nu}=\\eta_{\\mu\\nu}\\), so \\(T^{(\\Lambda)}_{\\mu\\nu} = \\text{diag}(\\frac{\\Lambda}{8\\pi G}, -\\frac{\\Lambda}{8\\pi G}, -\\frac{\\Lambda}{8\\pi G}, -\\frac{\\Lambda}{8\\pi G})\\). Thus \\(\\rho_\\Lambda = \\frac{\\Lambda}{8\\pi G}\\) and \\(p_\\Lambda = -\\frac{\\Lambda}{8\\pi G} = -\\rho_\\Lambda\\), so \\(w = p_\\Lambda/\\rho_\\Lambda = -1\\).\n\n(b) The modified field equations \\(G_{\\mu\\nu} = 8\\pi G T_{\\mu\\nu} - \\Lambda g_{\\mu\\nu}\\) can be written in Friedmann form. For a homogeneous isotropic universe (FLRW), the Friedmann equations become \\(H^2 = \\frac{8\\pi G}{3}\\rho + \\frac{\\Lambda}{3}\\) and \\(\\ddot{a}/a = -\\frac{4\\pi G}{3}(\\rho+3p) + \\frac{\\Lambda}{3}\\). Cosmic acceleration requires \\(\\ddot{a}>0\\), i.e., \\(\\Lambda > 4\\pi G(\\rho+3p)\\). A positive \\(\\Lambda > 0\\) provides a repulsive contribution. Observations indicate \\(\\Lambda \\approx 1.1\\times10^{-52}\\,\\text{m}^{-2}\\).\n\n(c) \\(\\nabla_\\mu T^{(\\Lambda)\\mu\\nu} = -\\frac{\\Lambda}{8\\pi G}\\nabla_\\mu g^{\\mu\\nu}\\). But \\(\\nabla_\\mu g^{\\mu\\nu}=0\\) by metric compatibility (the defining property of the Levi-Civita connection). Therefore \\(\\nabla_\\mu T^{(\\Lambda)\\mu\\nu} = 0\\) automatically, consistent with the contracted Bianchi identity \\(\\nabla_\\mu G^{\\mu\\nu}=0\\)."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Gravitational Waves",
+      "subtitle": "Linearized gravity, wave solutions, and the transverse-traceless polarizations of gravitational radiation",
+      "topics": [
+        {
+          "name": "Linearized General Relativity",
+          "explanation": "For weak gravitational fields, write \\(g_{\\mu\\nu} = \\eta_{\\mu\\nu} + h_{\\mu\\nu}\\) with \\(|h_{\\mu\\nu}|\\ll 1\\). Expanding Einstein's equations to first order in \\(h_{\\mu\\nu}\\) gives a set of linear wave equations.",
+          "details": "The key simplification is that products of Christoffel symbols (which are \\(\\sim\\partial h\\)) are quadratic in \\(h\\) and can be dropped. The linearized Riemann tensor is \\(R_{\\rho\\sigma\\mu\\nu}\\approx \\frac{1}{2}(\\partial_\\mu\\partial_\\sigma h_{\\rho\\nu}+\\partial_\\nu\\partial_\\rho h_{\\sigma\\mu}-\\partial_\\mu\\partial_\\rho h_{\\sigma\\nu}-\\partial_\\nu\\partial_\\sigma h_{\\rho\\mu})\\). After fixing gauge (Lorenz gauge), Einstein's vacuum equations reduce to \\(\\Box \\bar{h}_{\\mu\\nu}=0\\) where \\(\\bar{h}_{\\mu\\nu}=h_{\\mu\\nu}-\\frac{1}{2}\\eta_{\\mu\\nu}h\\) is the trace-reversed perturbation. This is exactly a wave equation: gravitational disturbances propagate at the speed of light."
+        },
+        {
+          "name": "Gauge Freedom and the Lorenz Gauge",
+          "explanation": "The linearized equations have a residual gauge freedom corresponding to infinitesimal coordinate transformations \\(x^\\mu \\to x^\\mu + \\xi^\\mu\\). This changes \\(h_{\\mu\\nu}\\) without changing physical observables.",
+          "details": "Under \\(x^\\mu\\to x^\\mu+\\xi^\\mu\\), the perturbation transforms as \\(h_{\\mu\\nu}\\to h_{\\mu\\nu} - \\partial_\\mu\\xi_\\nu - \\partial_\\nu\\xi_\\mu\\). This is analogous to gauge transformations in electromagnetism (\\(A_\\mu\\to A_\\mu+\\partial_\\mu\\lambda\\)). The Lorenz gauge \\(\\partial^\\mu\\bar{h}_{\\mu\\nu}=0\\) simplifies the equations to \\(\\Box\\bar{h}_{\\mu\\nu}=0\\). Even after imposing the Lorenz gauge, there is a residual gauge freedom (any \\(\\xi^\\mu\\) with \\(\\Box\\xi^\\mu=0\\)). This is used to impose the Transverse-Traceless (TT) gauge."
+        },
+        {
+          "name": "Plane Wave Solutions",
+          "explanation": "The wave equation \\(\\Box h_{\\mu\\nu}=0\\) has plane-wave solutions of the form \\(h_{\\mu\\nu} = A_{\\mu\\nu}e^{ik_\\alpha x^\\alpha}\\) where \\(k^\\mu k_\\mu=0\\), meaning gravitational waves travel at the speed of light.",
+          "details": "Substituting into \\(\\Box h_{\\mu\\nu}=0\\) gives \\(k^\\alpha k_\\alpha = 0\\): the wave 4-vector is null. For a wave traveling in the \\(z\\)-direction: \\(k^\\mu = \\omega(1,0,0,1)\\), so the solution depends on \\(z-t\\) (taking \\(c=1\\)). The amplitude \\(A_{\\mu\\nu}\\) must satisfy the Lorenz gauge condition \\(k^\\mu A_{\\mu\\nu}=0\\) (transversality) and the residual gauge can further require \\(A^\\mu{}_\\mu=0\\) (traceless) and \\(A_{0\\nu}=0\\) (temporal components zero). This is the Transverse-Traceless gauge."
+        },
+        {
+          "name": "Transverse-Traceless (TT) Gauge and Physical Polarizations",
+          "explanation": "In the TT gauge, gravitational waves propagating in the \\(z\\)-direction have only two independent polarization states: the \\(+\\) (plus) polarization and the \\(\\times\\) (cross) polarization, both acting in the transverse \\(xy\\) plane.",
+          "details": "In TT gauge, the only non-zero components of \\(h_{\\mu\\nu}\\) for a wave along \\(z\\) are \\(h_{xx}=-h_{yy}=h_+\\cos(kz-\\omega t)\\) and \\(h_{xy}=h_{yx}=h_\\times\\cos(kz-\\omega t)\\). These represent tidal distortions: \\(h_+\\) stretches distances in \\(x\\) while compressing in \\(y\\) (and vice versa half a period later); \\(h_\\times\\) does the same but rotated \\(45°\\). The two polarizations are related by a 45° rotation. This is analogous to the two photon polarizations in electromagnetism, but with a spin-2 character: a rotation by 180° (not 360°) returns the pattern to itself."
+        },
+        {
+          "name": "Physical Effect: Tidal Stretching and Squeezing",
+          "explanation": "A gravitational wave produces oscillatory tidal deformations: a ring of test particles is alternately stretched and compressed as the wave passes, with amplitude determined by \\(h_{\\mu\\nu}\\) and the proper separation.",
+          "details": "The geodesic deviation equation \\(\\frac{D^2\\delta x^\\mu}{d\\tau^2} = R^\\mu{}_{\\nu\\rho\\sigma}u^\\nu\\delta x^\\rho u^\\sigma\\) describes the relative acceleration of neighboring test masses. For the TT wave, this gives:\n\\[\\ddot{\\delta x} = \\frac{1}{2}\\ddot{h}_{xx}\\delta x,\\quad \\ddot{\\delta y} = -\\frac{1}{2}\\ddot{h}_{xx}\\delta y\\]\nThe proper distance between test masses at \\((\\pm L,0,0)\\) becomes \\(\\delta L = \\frac{1}{2}h_+ L\\). LIGO detects \\(h_+\\sim 10^{-21}\\), corresponding to a displacement of \\(10^{-18}\\) m for a 4 km arm — smaller than a proton."
+        },
+        {
+          "name": "Sources of Gravitational Waves",
+          "explanation": "Gravitational waves are produced by time-varying mass quadrupole moments. Binary systems, merging black holes and neutron stars, and supernova explosions are primary astrophysical sources.",
+          "details": "The leading-order gravitational wave luminosity is given by the quadrupole formula:\n\\[P = \\frac{G}{5c^5}\\langle\\dddot{Q}_{ij}\\dddot{Q}^{ij}\\rangle\\]\nwhere \\(Q_{ij} = \\int\\rho(x_i x_j - \\frac{1}{3}\\delta_{ij}r^2)d^3x\\) is the mass quadrupole tensor. Monopole and dipole radiation are absent: gravitational waves are inherently quadrupolar. For two masses orbiting at distance \\(r\\) with orbital frequency \\(\\Omega\\): \\(P \\sim \\frac{G^4 M^5}{c^5 r^5}\\). This was confirmed by the Hulse-Taylor binary pulsar."
+        },
+        {
+          "name": "Linearization vs. Nonlinearity of General Relativity",
+          "explanation": "The linearized theory is only valid for \\(|h_{\\mu\\nu}|\\ll 1\\). Near black holes or neutron stars, the full nonlinear Einstein equations must be used, requiring numerical relativity.",
+          "details": "Susskind emphasizes that Einstein's equations are highly nonlinear: the metric \\(g_{\\mu\\nu}\\) appears in the Christoffel symbols, which appear quadratically in the Riemann tensor, which is built into the Einstein tensor. The linearized theory drops all \\(h^2\\) terms. This works for gravitational waves far from their source. The gravitational wave itself carries energy (at second order in \\(h\\)), described by the Isaacson stress tensor \\(t_{\\mu\\nu} = \\frac{1}{32\\pi G}\\langle\\partial_\\mu h_{\\alpha\\beta}\\partial_\\nu h^{\\alpha\\beta}\\rangle\\). Numerical relativity solves the full nonlinear equations, e.g., for black-hole mergers detected by LIGO."
+        }
+      ],
+      "key_equations": [
+        {
+          "name": "Linearized metric perturbation",
+          "latex": "g_{\\mu\\nu} = \\eta_{\\mu\\nu} + h_{\\mu\\nu}, \\quad |h_{\\mu\\nu}| \\ll 1",
+          "description": "The metric is written as flat Minkowski space plus a small perturbation; the basis for weak-field (linearized) GR"
+        },
+        {
+          "name": "Gravitational wave equation (Lorenz gauge)",
+          "latex": "\\Box \\bar{h}_{\\mu\\nu} = 0, \\quad \\bar{h}_{\\mu\\nu} = h_{\\mu\\nu} - \\tfrac{1}{2}\\eta_{\\mu\\nu}h",
+          "description": "Vacuum linearized Einstein equations in Lorenz gauge; gravitational perturbations satisfy a massless wave equation"
+        },
+        {
+          "name": "Null wave vector condition",
+          "latex": "k^\\mu k_\\mu = -\\omega^2 + k^2 = 0",
+          "description": "Gravitational waves travel at the speed of light"
+        },
+        {
+          "name": "Plus polarization in TT gauge",
+          "latex": "h^{TT}_{\\mu\\nu} = \\begin{pmatrix} 0&0&0&0\\\\0&h_+&h_\\times&0\\\\0&h_\\times&-h_+&0\\\\0&0&0&0 \\end{pmatrix} \\cos(kz-\\omega t)",
+          "description": "The two physical polarizations of a gravitational wave propagating in the z-direction in the transverse-traceless gauge"
+        },
+        {
+          "name": "Geodesic deviation (tidal stretching)",
+          "latex": "\\frac{D^2 \\xi^i}{d\\tau^2} = -R^i{}_{0j0}\\xi^j",
+          "description": "Equation governing relative acceleration of free-falling test particles in a gravitational wave; determines the observable effect"
+        },
+        {
+          "name": "Quadrupole formula for gravitational wave power",
+          "latex": "P = \\frac{G}{5c^5}\\left\\langle \\dddot{Q}_{ij}\\dddot{Q}^{ij} \\right\\rangle",
+          "description": "Rate of energy radiated as gravitational waves by a system with time-varying mass quadrupole moment Q_ij"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "10-1",
+          "question": "A plane gravitational wave travels in the \\(z\\)-direction with \\(+\\) polarization only. The TT metric perturbation is \\(h_{xx}=-h_{yy}=A\\cos(\\omega t - kz)\\), with \\(h_{\\mu\\nu}=0\\) for all other components. Two test particles initially at rest at \\((x_0, 0, 0)\\) and \\((-x_0, 0, 0)\\) (distance \\(2x_0\\) apart). (a) Use the geodesic deviation equation to find how the proper distance \\(L(t)\\) between them changes. (b) What is the fractional length change \\(\\delta L/L\\)?",
+          "difficulty": "intermediate",
+          "solution": "Step 1 — Geodesic deviation equation.\nFor two nearby particles, the separation vector \\(\\xi^i\\) satisfies:\n\\[\\ddot{\\xi}^i = -R^i{}_{0j0}\\xi^j\\]\nIn the TT gauge with \\(h_+\\) polarization, the non-zero curvature components (to first order in \\(h\\)) are:\n\\[R^x{}_{0x0} = -\\frac{1}{2}\\ddot{h}_{xx} = \\frac{1}{2}A\\omega^2\\cos(\\omega t-kz)\\]\n\\[R^y{}_{0y0} = -\\frac{1}{2}\\ddot{h}_{yy} = -\\frac{1}{2}A\\omega^2\\cos(\\omega t-kz)\\]\n\nStep 2 — Solve for \\(x\\)-separation.\nFor particles along the \\(x\\)-axis, \\(\\xi^y=\\xi^z=0\\):\n\\[\\ddot{\\xi}^x = -R^x{}_{0x0}\\xi^x = -\\frac{1}{2}\\ddot{h}_{xx}\\xi^x\\]\nSince \\(\\xi^x\\approx x_0\\) (to first order), the equation gives:\n\\[\\ddot{\\xi}^x \\approx \\frac{1}{2}A\\omega^2\\cos(\\omega t-kz)\\cdot x_0\\]\n\nStep 3 — Integrate twice.\n\\[\\xi^x(t) = x_0\\left(1 + \\frac{1}{2}h_{xx}(t,0)\\right) = x_0\\left(1 + \\frac{A}{2}\\cos\\omega t\\right)\\]\n(evaluated at \\(z=0\\))\n\nStep 4 — Proper distance.\nThe proper distance between the particles is:\n\\[L(t) = \\int_{-x_0}^{x_0}\\sqrt{g_{xx}}\\,dx = \\int_{-x_0}^{x_0}\\sqrt{1+h_{xx}}\\,dx \\approx 2x_0\\left(1+\\frac{A}{2}\\cos\\omega t\\right)\\]\n\nStep 5 — Fractional change.\n\\[\\frac{\\delta L}{L} = \\frac{A}{2}\\cos\\omega t\\]\nThe fractional change in proper distance equals half the gravitational wave amplitude \\(h_+\\). This is why gravitational wave detectors (LIGO) measure \\(h/2\\) as the arm-length strain.",
+          "hint": "Use the linearized Riemann tensor and the fact that in TT gauge \\(R^i{}_{0j0}=-\\frac{1}{2}\\ddot{h}_{ij}\\). To first order, \\(\\xi^x\\approx x_0\\) on the right-hand side."
+        },
+        {
+          "id": "10-2",
+          "question": "Show that in the TT gauge, the gravitational wave must satisfy \\(h_{xx} = -h_{yy}\\) (traceless condition) and \\(h_{0\\mu}=0\\) (temporal components vanish) for a wave propagating in the \\(z\\)-direction. What are the two independent polarization modes? Describe qualitatively how a ring of test particles responds to each.",
+          "difficulty": "intermediate",
+          "solution": "Step 1 — Starting conditions.\nIn the Lorenz gauge, \\(\\partial^\\mu\\bar{h}_{\\mu\\nu}=0\\). For a plane wave \\(h_{\\mu\\nu}=A_{\\mu\\nu}e^{ik_\\alpha x^\\alpha}\\) with \\(k^\\mu=(\\omega,0,0,\\omega)\\) (propagating in \\(z\\)), Lorenz gauge gives \\(k^\\mu A_{\\mu\\nu}=0\\), i.e., \\(A_{0\\nu}+A_{3\\nu}=0\\).\n\nStep 2 — Residual gauge freedom.\nWith the residual gauge transformation \\(\\xi^\\mu = \\epsilon^\\mu e^{ik_\\alpha x^\\alpha}\\) (satisfying \\(\\Box\\xi^\\mu=0\\)), we can set: (a) \\(A_{0\\mu}=0\\) (temporal components vanish), (b) \\(A^\\mu{}_\\mu=0\\) (trace vanishes, giving the TT gauge name).\n\nStep 3 — Constraints from \\(A_{0\\mu}=0\\) and \\(k^\\mu A_{\\mu\\nu}=0\\).\nFrom \\(A_{0\\nu}=0\\) and \\(A_{0\\nu}+A_{3\\nu}=0\\): \\(A_{3\\nu}=0\\). So all components with a 0 or 3 index vanish. Only \\(A_{xx}, A_{xy}, A_{yx}, A_{yy}\\) can be non-zero.\n\nStep 4 — Traceless condition.\n\\(A^\\mu{}_\\mu = \\eta^{\\mu\\nu}A_{\\mu\\nu} = -A_{00}+A_{11}+A_{22}+A_{33} = 0+A_{xx}+A_{yy}+0=0\\), so \\(A_{yy}=-A_{xx}\\). With \\(A_{xy}=A_{yx}\\) (symmetry), there are exactly two independent components: \\(h_+ = A_{xx}\\) and \\(h_\\times = A_{xy}\\).\n\nStep 5 — Physical effects.\n\\(+\\) polarization (\\(h_+\\neq 0, h_\\times=0\\)): A ring of particles in the \\(xy\\)-plane is stretched in \\(x\\) and compressed in \\(y\\) during the first half-cycle, then compressed in \\(x\\) and stretched in \\(y\\) during the second half-cycle. The ring oscillates between a horizontal and a vertical ellipse.\n\n\\(\\times\\) polarization (\\(h_+=0, h_\\times\\neq 0\\)): The same oscillation, but rotated by \\(45°\\). The ring oscillates between ellipses aligned at \\(\\pm45°\\).\n\nThe two polarizations are related by a \\(45°\\) rotation, reflecting the spin-2 nature of the graviton (a spin-1 photon has polarizations related by a \\(90°\\) rotation).",
+          "hint": "Apply the Lorenz gauge condition \\(k^\\mu A_{\\mu\\nu}=0\\) for \\(k^\\mu=(\\omega,0,0,\\omega)\\). Then use the residual gauge freedom to set \\(A_{0\\mu}=0\\) and \\(A^\\mu{}_\\mu=0\\). Count remaining degrees of freedom."
+        },
+        {
+          "id": "10-3",
+          "question": "LIGO detects gravitational waves from a binary black hole merger at distance \\(d\\). The wave strain measured at Earth is \\(h_+\\sim 10^{-21}\\). The detector arms have length \\(L=4\\,\\text{km}\\). (a) Estimate the change in arm length \\(\\delta L\\). (b) If the wave frequency is \\(f=100\\,\\text{Hz}\\), estimate the velocity of the test masses (mirrors) at the ends of the arms. (c) Why is the signal periodic and what determines the frequency of the gravitational wave?",
+          "difficulty": "beginner",
+          "solution": "Step 1 — Change in arm length.\nFrom the result of Exercise 10-1, the fractional arm-length change is:\n\\[\\frac{\\delta L}{L} = \\frac{h_+}{2}\\]\nSo:\n\\[\\delta L = \\frac{h_+ L}{2} = \\frac{10^{-21}\\times 4\\times10^3\\,\\text{m}}{2} = 2\\times10^{-18}\\,\\text{m}\\]\nThis is about \\(2\\times10^{-3}\\,\\text{fm}\\), one-thousandth the diameter of a proton.\n\nStep 2 — Velocity of test masses.\nThe arm length oscillates as \\(\\delta L(t) = \\frac{h_+L}{2}\\cos(2\\pi ft)\\). The velocity is:\n\\[v = \\dot{\\delta L} = -\\frac{h_+L}{2}\\cdot 2\\pi f\\sin(2\\pi ft)\\]\nPeak velocity:\n\\[v_{\\max} = \\pi f h_+ L = \\pi\\times100\\times10^{-21}\\times4\\times10^3 \\approx 1.3\\times10^{-15}\\,\\text{m/s}\\]\nThis is an extraordinarily small velocity — the mirrors barely move.\n\nStep 3 — Why periodic and what determines frequency.\nThe gravitational wave is produced by the orbital motion of two masses. For a binary system in circular orbit with orbital frequency \\(f_{\\text{orb}}\\), the mass quadrupole moment oscillates at \\(2f_{\\text{orb}}\\) (the quadrupole completes two cycles per orbit). Therefore the gravitational wave frequency is \\(f_{\\text{GW}} = 2f_{\\text{orb}}\\). The wave is periodic because the orbital motion is (approximately) periodic. As the binary loses energy to gravitational radiation, the orbit shrinks, \\(f_{\\text{orb}}\\) increases, and the gravitational wave frequency chirps upward — the characteristic 'chirp' signal of a binary merger.",
+          "hint": "Use \\(\\delta L = h_+ L/2\\). For the velocity, differentiate the oscillating arm length with respect to time. The gravitational wave frequency is twice the orbital frequency."
+        }
+      ],
+      "exam_questions": [
+        {
+          "id": "10-E1",
+          "question": "Starting from the vacuum linearized Einstein equations in Lorenz gauge, \\(\\Box\\bar{h}_{\\mu\\nu}=0\\) with \\(\\partial^\\mu\\bar{h}_{\\mu\\nu}=0\\): (a) Show that a plane-wave ansatz \\(\\bar{h}_{\\mu\\nu}=A_{\\mu\\nu}e^{ik_\\alpha x^\\alpha}\\) satisfies the wave equation if and only if \\(k^\\mu k_\\mu=0\\). (b) Apply the Lorenz gauge condition to show \\(k^\\mu A_{\\mu\\nu}=0\\). (c) After using all available gauge freedom to reach the TT gauge, show that for a wave in the \\(z\\)-direction there are exactly 2 independent degrees of freedom. (d) Show that these degrees of freedom have spin-2 character: i.e., under a rotation by angle \\(\\theta\\) about the \\(z\\)-axis, the two polarizations transform as \\((h_+, h_\\times)\\to (h_+\\cos 2\\theta - h_\\times\\sin 2\\theta,\\; h_+\\sin 2\\theta + h_\\times\\cos 2\\theta)\\).",
+          "solution": "(a) Substituting \\(\\bar{h}_{\\mu\\nu}=A_{\\mu\\nu}e^{ikx}\\) into \\(\\Box\\bar{h}_{\\mu\\nu}=0\\): \\(\\Box e^{ikx} = \\eta^{\\mu\\nu}\\partial_\\mu\\partial_\\nu e^{ikx} = (ik_\\mu)(ik_\\nu)\\eta^{\\mu\\nu}e^{ikx} = -k^\\mu k_\\mu e^{ikx}\\). So \\(\\Box\\bar{h}_{\\mu\\nu}=0\\) iff \\(k^\\mu k_\\mu=0\\). Since \\(k^\\mu k_\\mu = -\\omega^2+|\\mathbf{k}|^2=0\\), the wave travels at speed \\(c=1\\).\n\n(b) \\(\\partial^\\mu\\bar{h}_{\\mu\\nu}=0\\) gives \\(ik^\\mu A_{\\mu\\nu}e^{ikx}=0\\), so \\(k^\\mu A_{\\mu\\nu}=0\\). This is 4 equations (one per \\(\\nu\\)).\n\n(c) Count: \\(A_{\\mu\\nu}\\) symmetric \\(\\Rightarrow\\) 10 components. Lorenz gauge: 4 conditions \\(k^\\mu A_{\\mu\\nu}=0\\). Remaining gauge freedom with \\(\\Box\\xi^\\mu=0\\): 4 functions \\(\\epsilon^\\mu\\). Net: \\(10-4-4=2\\) physical degrees of freedom.\n\nExplicitly for \\(k^\\mu=\\omega(1,0,0,1)\\): Lorenz gives \\(A_{0\\nu}=-A_{3\\nu}\\). Residual gauge sets \\(A_{0\\mu}=0\\) (hence \\(A_{3\\mu}=0\\)) and \\(A^\\mu{}_\\mu=0\\) (\\(A_{xx}+A_{yy}=0\\)). Remaining: \\(A_{xx}(=-A_{yy})\\) and \\(A_{xy}(=A_{yx})\\). These are \\(h_+\\) and \\(h_\\times\\).\n\n(d) Under rotation by \\(\\theta\\) about \\(z\\): \\(x\\to x\\cos\\theta-y\\sin\\theta\\), \\(y\\to x\\sin\\theta+y\\cos\\theta\\). The metric perturbation transforms as a rank-2 tensor in the transverse plane. The combination \\(h_+\\pm ih_\\times\\) picks up a phase \\(e^{\\pm 2i\\theta}\\) under rotation by \\(\\theta\\), indicating spin-2. Explicitly: \\(h_{x'x'} = h_{xx}\\cos^2\\theta + 2h_{xy}\\sin\\theta\\cos\\theta + h_{yy}\\sin^2\\theta\\). Using \\(h_{yy}=-h_{xx}\\): \\(h_{x'x'} = h_{xx}(\\cos^2\\theta-\\sin^2\\theta) + 2h_{xy}\\sin\\theta\\cos\\theta = h_+\\cos 2\\theta + h_\\times\\sin 2\\theta\\). Similarly \\(h_{x'y'}=h_+\\sin 2\\theta - h_\\times\\cos 2\\theta\\) (with appropriate sign conventions). Rotating by \\(\\pi\\) gives a phase \\(e^{2i\\pi}=1\\), showing that the pattern is unchanged under \\(180°\\) rotation — confirming spin-2 helicity."
+        },
+        {
+          "id": "10-E2",
+          "question": "Two point masses \\(M_1\\) and \\(M_2\\) orbit their center of mass in a circular orbit of separation \\(a\\). (a) Compute the mass quadrupole moment tensor \\(Q_{ij}(t)\\). (b) Using the quadrupole formula \\(P = \\frac{G}{5c^5}\\langle\\dddot{Q}_{ij}\\dddot{Q}^{ij}\\rangle\\), find the gravitational wave luminosity in terms of \\(M_1, M_2, a, G, c\\). (c) Show that the gravitational wave frequency is twice the orbital frequency. (d) Using Kepler's third law \\(\\Omega^2 = G(M_1+M_2)/a^3\\), express \\(P\\) in terms of \\(\\Omega\\) or orbital period \\(T\\) and discuss how orbital decay causes the gravitational wave frequency to increase (chirp).",
+          "solution": "(a) Place the center of mass at origin. The masses are at \\(\\mathbf{r}_1 = \\frac{M_2}{M}a(\\cos\\Omega t, \\sin\\Omega t, 0)\\) and \\(\\mathbf{r}_2 = -\\frac{M_1}{M}a(\\cos\\Omega t, \\sin\\Omega t, 0)\\), where \\(M=M_1+M_2\\). The reduced mass is \\(\\mu=M_1 M_2/M\\).\n\nThe (STF) quadrupole: \\(Q_{ij} = \\sum_A m_A(x_i^A x_j^A - \\frac{1}{3}\\delta_{ij}r_A^2)\\). The effective contribution is from \\(\\mu\\) orbiting at distance \\(a/2\\) ... or more simply the two-body reduces to one-body with reduced mass \\(\\mu\\) at distance \\(a\\):\n\\[Q_{xx} = \\mu a^2(\\cos^2\\Omega t - 1/3) = \\frac{\\mu a^2}{2}(1+\\cos 2\\Omega t) - \\frac{\\mu a^2}{3}\\]\n\\[Q_{yy} = \\frac{\\mu a^2}{2}(1-\\cos 2\\Omega t) - \\frac{\\mu a^2}{3}\\]\n\\[Q_{xy} = Q_{yx} = \\frac{\\mu a^2}{2}\\sin 2\\Omega t\\]\nAll \\(z\\)-components are zero. The time-varying parts oscillate at frequency \\(2\\Omega\\).\n\n(b) Triple time derivative: \\(\\dddot{Q}_{xx} = -(-8\\mu a^2\\Omega^3\\cos 2\\Omega t)=8\\mu a^2\\Omega^3\\cos 2\\Omega t\\) (sign conventions aside). More carefully: \\(\\dot{Q}_{xx}=-\\mu a^2\\Omega\\sin 2\\Omega t\\cdot 2\\), \\(\\ddot{Q}_{xx}=-2\\mu a^2\\Omega^2\\cdot 2\\cos 2\\Omega t\\), \\(\\dddot{Q}_{xx}=8\\mu a^2\\Omega^3\\sin 2\\Omega t\\). Similarly \\(\\dddot{Q}_{yy}=-8\\mu a^2\\Omega^3\\sin 2\\Omega t\\), \\(\\dddot{Q}_{xy}=-8\\mu a^2\\Omega^3\\cos 2\\Omega t\\).\n\n\\[\\dddot{Q}_{ij}\\dddot{Q}^{ij} = 128\\mu^2 a^4\\Omega^6\\sin^2 2\\Omega t + 128\\mu^2 a^4\\Omega^6\\sin^2 2\\Omega t + 128\\mu^2 a^4\\Omega^6\\cos^2 2\\Omega t + \\ldots\\]\nTime-averaging: \\(\\langle\\sin^2\\rangle=\\langle\\cos^2\\rangle=1/2\\). The result:\n\\[P = \\frac{32G}{5c^5}\\mu^2 a^4\\Omega^6\\]\nWriting \\(\\mu = M_1 M_2/M\\) and using Kepler \\(\\Omega^2=GM/a^3\\):\n\\[P = \\frac{32G^4}{5c^5}\\frac{M_1^2 M_2^2(M_1+M_2)}{a^5}\\]\n\n(c) From (a), the quadrupole oscillates as \\(\\sin 2\\Omega t, \\cos 2\\Omega t\\), so the gravitational wave frequency is \\(f_{\\text{GW}}=2f_{\\text{orb}}=\\Omega/\\pi\\).\n\n(d) The orbit loses energy: \\(\\dot{E}=-P\\). Orbital energy \\(E=-G M_1 M_2/(2a)\\), so \\(\\dot{a}=-2a^2\\dot{E}/(G M_1 M_2)\\) decreases. As \\(a\\) decreases, from Kepler's law \\(\\Omega\\propto a^{-3/2}\\) increases. Since \\(f_{\\text{GW}}=2\\Omega/(2\\pi)\\propto a^{-3/2}\\), the frequency increases — this is the chirp. The time to merger scales as \\(t_c\\propto a^4\\) (integrating \\(da/dt\\propto a^{-3}\\)), so the inspiral accelerates, producing the characteristic rapid rise in frequency and amplitude just before merger."
+        }
+      ]
+    }
+  ]
+}
